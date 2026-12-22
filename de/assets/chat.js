@@ -1206,11 +1206,318 @@ const EXTRA = {
     terugbel: ['ruckruf', 'rueckruf', 'ruckrufen', 'zuruckrufen', 'zuruck rufen', 'rufen sie mich an', 'rufen sie mich zuruck', 'rufen sie uns an', 'rufen sie uns zuruck', 'ruf mich an', 'ruf mich zuruck', 'ruft mich an', 'ruft mich zuruck', 'rufen sie an', 'ruft an', 'mich anrufen', 'uns anrufen', 'mich bitte anrufen', 'konnen sie mich anrufen', 'konnten sie mich anrufen', 'konnen sie mich zuruckrufen', 'rufen sie mich bitte', 'rufen sie mich doch', 'melden sie sich bei mir', 'melden sie sich telefonisch', 'kontaktieren sie mich', 'nehmen sie kontakt mit mir auf', 'nehmen sie kontakt auf', 'kontakt mit mir auf', 'ich mochte einen anruf', 'ich hatte gern einen anruf', 'ich hatte gerne einen anruf', 'angerufen werden', 'zuruckgerufen werden', 'lassen sie mich anrufen', 'lassen sie mich zuruckrufen', 'bitte um ruckruf', 'bitte um rueckruf']
   }
 };
+/* ---------- Spanje: de tabellen voor /nl/ en /en/ van de Spaanse site (land 'es') ---------- */
+/* De Nederlandse en Engelse versie van de Spaanse site is een letterlijke vertaling van de Spaanse site. Daarom hebben deze tabellen dezelfde
+   vorm en sleutels als de Spaanse (T.es, DATA.es, SLIM.es, EXTRA.es). Is de Spaanse tekst gewoon een vertaling van de tekst voor de Nederlandse site (uiterstgroen.nl),
+   dan is die tekst overgenomen; is hij voor Spanje aangepast, dan is het Spaans vertaald. De oorspronkelijke tabellen (T.nl, T.en en de rest) blijven
+   zoals ze zijn. Hier staat niets over een toonzaal, Nederlandse subsidie- of salderingsregels of de pagina's met de adrescheck en de keuzehulp.
+   De teksten staan in hun definitieve vorm, zonder de demotekst, net als bij de Duitse tabel: live.mjs hoeft er niets aan te veranderen.
+   Alleen de motor kiest ze, als window.UG.land 'es' is (maakMotor, optie land). */
+const SPANJE = (() => {
+  const nl = {
+    T: {
+      open: 'Chat openen', sluit: 'Chat sluiten', titel: 'Uiterst Groen',
+      sub: 'Stel uw vraag. Liever een mens? Dat kan altijd.',
+      voet: 'Deze assistent geeft vaste antwoorden op basis van de informatie op deze site. Wilt u liever een mens spreken, dan kan dat altijd.',
+      hallo: 'Goedendag. Waar kan ik u mee helpen?',
+      chips: {
+        afspraak: 'Afspraak maken', storing: 'Storing melden', mens: 'Iemand spreken',
+        prijs: 'Wat kost het?', subsidie: 'Is er subsidie?', duur: 'Hoe lang duurt het?', passen: 'Kan dat bij mij?',
+        ja: 'Ja', nee: 'Nee', weet: 'Weet ik niet'
+      },
+      label: 'Uw vraag', plaats: 'Typ uw vraag', stuur: 'Verstuur',
+      gevaar: 'Bij brand of direct gevaar: bel 112.',
+      afspraak: 'In Spanje hebben wij geen toonzaal. Het adviesgesprek en de schouw vinden bij u thuis plaats, op afspraak.',
+      afspraakKnop: 'Maak een afspraak',
+      schouw: 'Bij een schouw komt Serge bij u thuis kijken naar uw dak, meterkast en de plek van de installatie.',
+      schouwKnop: 'Kies een moment',
+      verkoop: 'In een verkoopgesprek bespreekt Vincent bij u thuis met u wat het best bij uw woning past.',
+      verkoopKnop: 'Plan een gesprek',
+      storing: 'Een storing melden kan ook zonder in te loggen. Op de storingspagina vult u in wat u merkt. Weet u de foutcode? Dan kunt u die eerst opzoeken.',
+      storingKnop: 'Storing melden', codesKnop: 'Foutcodes bekijken',
+      storingVraag: 'Vervelend. Om welk apparaat gaat het?',
+      storingBij: {
+        zonnepanelen: 'Storing bij mijn zonnepanelen', thuisbatterij: 'Storing bij mijn thuisbatterij',
+        warmtepomp: 'Storing bij mijn warmtepomp', airco: 'Storing bij mijn airco', laadpaal: 'Storing bij mijn laadpaal'
+      },
+      codeZin: 'Dat lijkt op foutcode {t}.', codeLees: 'Lees de uitleg',
+      codeOnbekend: 'Die foutcode kan ik niet vinden. Op de storingspagina kunt u de code en wat u ziet doorgeven.',
+      codeMerk: 'Die code komt bij meer merken voor. Van welk merk is uw apparaat?',
+      prijs: 'Prijzen zetten we niet online, want elke woning is anders. Na een adviesgesprek krijgt u een voorstel op papier.',
+      prijsGeen: 'Op onze site staan geen prijzen, omdat het per huis verschilt.',
+      prijsKnop: 'Plan een vrijblijvend gesprek',
+      leesMeer: 'Lees meer',
+      paginaGeen: 'Daar heb ik geen kort antwoord op. Meer leest u op de pagina ‘{t}’.', paginaKnop: 'Lees de pagina',
+      probleemZin: 'Dat lijkt op het probleem ‘{t}’.',
+      aanbodMeer: 'Ja, wij plaatsen {l}.', aanbodEn: ' en ',
+      aanbodNoun: { zonnepanelen: 'zonnepanelen', thuisbatterij: 'thuisbatterijen', warmtepomp: 'warmtepompen', airco: 'airco’s', laadpaal: 'laadpalen' },
+      aanbodNee: 'Dat doen wij niet. Wij plaatsen zonnepanelen, thuisbatterijen, warmtepompen, airco’s en laadpalen.',
+      groetAntw: 'Hallo! Stel gerust uw vraag over zonnepanelen, een thuisbatterij, een warmtepomp, airco of een laadpaal.',
+      groetNogmaals: 'Ik ben er nog. Wat wilt u weten?',
+      bedoel: 'Bedoelt u een van deze vragen?',
+      onbekend: 'Daar kan ik u in deze chat niet verder mee helpen. Zal ik vragen of Vincent of Miriam u terugbelt?',
+      jaBel: 'Ja, bel me terug', belZelf: 'Bel zelf',
+      neeBel: 'Prima. Heeft u een andere vraag? U kunt ons ook altijd zelf bellen.',
+      vervolg: 'Waar kan ik u mee helpen?',
+      graag: 'Graag gedaan. Kan ik u nog ergens mee helpen?',
+      doei: 'Tot ziens, en een fijne dag nog.',
+      wie: 'Ik ben de digitale assistent van Uiterst Groen. Ik geef vaste antwoorden op basis van de informatie op de site, en u kunt altijd een mens spreken.',
+      koopQ: {
+        woning: 'Is de woning uw eigendom?', zonnepanelen: 'Heeft u al zonnepanelen?', schaduw: 'Is uw dak vrij van schaduw?',
+        cv: 'Heeft u nu een gasketel?', oprit: 'Heeft u een eigen oprit of garage?', koelen: 'Wilt u de ruimte ook koelen in de zomer?'
+      },
+      dank: 'Dank u.',
+      koopAfspraak: 'Wilt u dat Serge bij u thuis komt kijken, of eerst praten met Vincent? Beide is vrijblijvend.',
+      knopSchouw: 'Schouw met Serge', knopVerkoop: 'Gesprek met Vincent',
+      mensIntro: 'U kunt ons schrijven of uw gegevens achterlaten op de contactpagina. Dan kunnen Vincent of Miriam contact met u opnemen.',
+      naam: 'Naam', contact: 'Telefoon of e-mail', vraag: 'Uw vraag', verstuurForm: 'Verstuur',
+      zelfBellen: 'Liever zelf bellen?', belNu: 'Bel',
+      bedankt: 'Bedankt. Vincent of Miriam neemt contact op met u.',
+      formKnop: 'Naar de contactpagina',
+      offtopic: 'Daar kan ik u in deze chat niet bij helpen. Ik beantwoord vragen over zonnepanelen, een thuisbatterij, een warmtepomp, airco en laadpalen. Voor iets anders belt of mailt u ons gerust: {tel} of {mail}. Of zal ik vragen of Vincent of Miriam u terugbelt?',
+      paginasIntro: 'Daar heb ik geen kort antwoord op. Deze pagina’s komen het dichtst in de buurt:',
+      paginasKan: 'Of wij dat doen, hangt af van uw situatie; de adviseur vertelt het u graag. Deze pagina’s komen het dichtst in de buurt:',
+      paginaRegel: '‘{t}’: {k}',
+      belAanbod: 'Zal ik vragen of Vincent of Miriam u terugbelt?',
+      vraagProductSubsidie: 'Voor welk product wilt u het weten?',
+      vraagProduct: 'Graag. Voor welk product wilt u weten of het bij uw huis past?',
+      productChips: { zonnepanelen: 'Zonnepanelen', thuisbatterij: 'Thuisbatterij', warmtepomp: 'Warmtepomp', airco: 'Airco', laadpaal: 'Laadpaal' },
+      pastVan: {
+        zonnepanelen: 'Bij zonnepanelen hangt het af van uw dak: de richting en de helling, schaduw, de ruimte en de staat van het dak. Helemaal zeker weten we het bij de opname bij u thuis.',
+        thuisbatterij: 'Bij een thuisbatterij hangt het af van hoeveel stroom u overhoudt, wat u ’s avonds gebruikt en of er een geschikte plek is. Helemaal zeker weten we het bij de opname bij u thuis.',
+        warmtepomp: 'Bij een warmtepomp hangt het af van de isolatie, of uw huis warm wordt met water van 50 graden, de ruimte binnen en buiten en uw stroomaansluiting. Helemaal zeker weten we het bij de opname bij u thuis.',
+        airco: 'Bij een airco hangt het af van de kamers en van een goede plek voor de buitenunit. Helemaal zeker weten we het bij de opname bij u thuis.',
+        laadpaal: 'Bij een laadpaal hangt het af van waar uw auto staat en wat uw aansluiting aankan. Helemaal zeker weten we het bij de opname bij u thuis.'
+      },
+      past: 'Bij {p} hangt het af van uw woning, zoals het dak, de groepenkast en de ruimte. Helemaal zeker weten we het bij de opname bij u thuis.',
+      pastZelf: 'U kunt eerst nalezen hoe het werkt, en de adviseur loopt het vrijblijvend met u door.',
+      pastPagina: 'Lees hoe het werkt', adrescheck: '', keuzehulp: '', productPagina: 'Lees over dit product', installLees: 'Over de installatie',
+      aantal: 'Hoeveel panelen u nodig heeft, hangt af van hoeveel stroom u verbruikt, van de ruimte op uw dak en van de ligging. De adviseur rekent het met u door bij de opname.',
+      rekenhulp: '', hoeWerkt: 'Hoe het werkt',
+      plaatsJa: 'Ja, wij werken onder meer in {p}. Wij werken vanuit Kerkrade, in het zuiden van Nederland.',
+      leesDeel: 'Lees dit onderdeel', gesprekKnop: 'Plan een gesprek',
+      klacht: 'Vervelend om te horen. Vertel het ons, dan lossen we het samen op.',
+      klachtBel: 'U kunt ons ook zelf bellen of mailen.',
+      klachtStoring: 'Gaat het om een storing, dan meldt u die het snelst via de storingspagina.',
+      mailKnop: 'Mail ons', contactKnop: 'Contact',
+      levensduurGeen: 'De levensduur verschilt per apparaat en hangt af van het gebruik. Hoeveel jaar u kunt verwachten, vertelt de adviseur u per apparaat; goed onderhoud helpt het apparaat langer mee te gaan.',
+      onderhoudPagina: 'Onderhoud en storingen', toestemmingPagina: 'Toestemming',
+      wanneer: 'U kiest zelf een vrij moment. Dat kan voor een schouw bij u thuis met Serge, of voor een gesprek met Vincent, eveneens bij u thuis.',
+      wanneerSchouw: 'Schouw bij mij thuis',
+      besparingZon: 'Wat zonnepanelen u opleveren, hangt af van uw verbruik, uw dak en hoeveel van de stroom u zelf gebruikt. Een bedrag noem ik hier niet. De pagina ‘Hoe het werkt’ noemt PVGIS, een hulpmiddel om de opbrengst in uw regio te schatten; daarna rekent de adviseur het voor uw situatie door.',
+      besparingAlg: 'Wat u bespaart, hangt af van uw woning, uw verbruik en hoeveel stroom u zelf gebruikt. Een bedrag noem ik hier niet; de adviseur rekent het met u door voor uw situatie.',
+      opbrengstMaand: 'Opbrengst per maand', kostenPagina: 'Wat bepaalt de kosten',
+      vergelijkSlot: 'Welke van de twee beter bij u past, en wat dat kost, hangt af van uw woning. Een prijsvergelijking maak ik hier niet; de adviseur zet ze graag voor u naast elkaar.',
+      vergelijkPagina: 'Lees over {d}',
+      woning: {
+        tussenwoning: 'Een tussenwoning heeft aan twee kanten buren en verliest daardoor minder warmte dan een huis met meer buitenmuren. De ruimte in de tuin, op het dak en voor de deur is vaak beperkt.',
+        hoekwoning: 'Een hoekwoning heeft een buitenmuur meer dan de huizen in het midden van de rij. Die zijgevel kost warmte, maar de vrije kant kan ook extra mogelijkheden geven om iets te plaatsen.',
+        'twee-onder-een-kap': 'Een twee-onder-een-kapwoning heeft drie vrije kanten en één muur samen met de buren. Het verbruik ligt gemiddeld hoger dan in een rijwoning.',
+        vrijstaand: 'Een vrijstaand huis heeft aan alle kanten buitenmuren en gemiddeld het hoogste verbruik van alle woningtypes. U hebt vaak de meeste ruimte, maar er is ook meer om goed over na te denken.',
+        appartement: 'In een appartement beslist u zelden alleen, omdat onder meer de gevel van alle eigenaars samen is. Het verbruik is gemiddeld het laagst van alle woningtypes, en dat verandert welke stappen logisch zijn.'
+      },
+      woningSlot: 'De adviseur bespreekt in een vrijblijvend gesprek met u wat bij uw woning past; helemaal zeker weten we het pas bij de opname bij u thuis.',
+      woningPagina: {},
+      merkAnder: 'Of een ander merk bij u kan, en welke merken we bij warmtepompen, airco’s en laadpalen gebruiken, bespreekt de adviseur met u in het gesprek.',
+      prijsIndicatieGeen: 'Ook een indicatie of een vanafprijs noem ik niet, want het verschilt echt per huis. Na een adviesgesprek krijgt u een voorstel op papier voor uw situatie.',
+      prijsIndicatie: 'Ook een indicatie of een vanafprijs noem ik niet, want het verschilt echt per huis. Wat de kosten bepaalt, leest u op de pagina hieronder; na een adviesgesprek krijgt u een voorstel op papier voor uw situatie.',
+      prijsBedrag: 'Een bedrag noem of bevestig ik hier niet, want de prijs verschilt per huis. De adviseur bespreekt in een vrijblijvend gesprek wat het bij u wordt.'
+    }
+  };
+  const en = {
+    T: {
+      open: 'Open chat', sluit: 'Close chat', titel: 'Uiterst Groen',
+      sub: 'Ask your question. Prefer a person? You can always do that.',
+      voet: 'This assistant gives fixed answers based on the information on this site. If you prefer, you can always speak to a person.',
+      hallo: 'Good day. How can I help you?',
+      chips: {
+        afspraak: 'Make an appointment', storing: 'Report a fault', mens: 'Speak to someone',
+        prijs: 'What does it cost?', subsidie: 'Is there a subsidy?', duur: 'How long does it take?', passen: 'Does that suit my home?',
+        ja: 'Yes', nee: 'No', weet: 'I do not know'
+      },
+      label: 'Your question', plaats: 'Type your question', stuur: 'Send',
+      gevaar: 'In case of fire or immediate danger, call 112.',
+      afspraak: 'We do not have an exhibition space in Spain. The advice meeting and the site survey take place at your home, by appointment.',
+      afspraakKnop: 'Make an appointment',
+      schouw: 'For a site survey, Serge comes to your home to look at your roof, consumer unit and the place for the installation.',
+      schouwKnop: 'Choose a time',
+      verkoop: 'In a sales conversation, Vincent discusses with you, at your home, what suits your home best.',
+      verkoopKnop: 'Plan a conversation',
+      storing: 'You can report a fault without logging in. On the fault page you describe what you notice. Do you know the error code? Then you can look it up first.',
+      storingKnop: 'Report a fault', codesKnop: 'View error codes',
+      storingVraag: 'I am sorry to hear that. Which device is it about?',
+      storingBij: {
+        zonnepanelen: 'Fault with my solar panels', thuisbatterij: 'Fault with my home battery',
+        warmtepomp: 'Fault with my heat pump', airco: 'Fault with my air conditioning', laadpaal: 'Fault with my EV charger'
+      },
+      codeZin: 'That looks like error code {t}.', codeLees: 'Read the explanation',
+      codeOnbekend: 'I cannot find that error code. On the fault page you can pass on the code and what you see.',
+      codeMerk: 'That code exists for more than one brand. Which brand is your device?',
+      prijs: 'We do not put prices online, because every home is different. After an advice conversation you receive a proposal on paper.',
+      prijsGeen: 'There are no prices on our site, because it differs from home to home.',
+      prijsKnop: 'Plan a no-obligation conversation',
+      leesMeer: 'Read more',
+      paginaGeen: 'I do not have a short answer to that. You can read more on the page ‘{t}’.', paginaKnop: 'Read the page',
+      probleemZin: 'That looks like the problem ‘{t}’.',
+      aanbodMeer: 'Yes, we install {l}.', aanbodEn: ' and ',
+      aanbodNoun: { zonnepanelen: 'solar panels', thuisbatterij: 'home batteries', warmtepomp: 'heat pumps', airco: 'air conditioning', laadpaal: 'EV chargers' },
+      aanbodNee: 'We do not do that. We install solar panels, home batteries, heat pumps, air conditioning and EV chargers.',
+      groetAntw: 'Hello! Feel free to ask your question about solar panels, a home battery, a heat pump, air conditioning or an EV charger.',
+      groetNogmaals: 'I am still here. What would you like to know?',
+      bedoel: 'Do you mean one of these questions?',
+      onbekend: 'I cannot help you any further with that in this chat. Shall I ask whether Vincent or Miriam can call you back?',
+      jaBel: 'Yes, call me back', belZelf: 'Call us yourself',
+      neeBel: 'Fine. Do you have another question? You can also always call us yourself.',
+      vervolg: 'How can I help you?',
+      graag: 'You are welcome. Can I help you with anything else?',
+      doei: 'Goodbye, and have a nice day.',
+      wie: 'I am the digital assistant of Uiterst Groen. I give fixed answers based on the information on the site, and you can always speak to a person.',
+      koopQ: {
+        woning: 'Is it a home you own?', zonnepanelen: 'Do you already have solar panels?', schaduw: 'Is your roof free of shade?',
+        cv: 'Do you currently have a gas boiler?', oprit: 'Do you have your own driveway or garage?', koelen: 'Do you also want to cool the room in summer?'
+      },
+      dank: 'Thank you.',
+      koopAfspraak: 'Would you like Serge to come and look at your home, or to talk to Vincent first? Both are without obligation.',
+      knopSchouw: 'Site survey with Serge', knopVerkoop: 'Conversation with Vincent',
+      mensIntro: 'You can write to us or leave your details on the contact page. Then Vincent or Miriam can get in touch with you.',
+      naam: 'Name', contact: 'Phone or email', vraag: 'Your question', verstuurForm: 'Send',
+      zelfBellen: 'Prefer to call yourself?', belNu: 'Call',
+      bedankt: 'Thank you. Vincent or Miriam will contact you.',
+      formKnop: 'To the contact page',
+      offtopic: 'I cannot help you with that in this chat. I answer questions about solar panels, a home battery, a heat pump, air conditioning and EV chargers. For anything else, feel free to call or email us: {tel} or {mail}. Or shall I ask Vincent or Miriam to call you back?',
+      paginasIntro: 'I do not have a short answer to that. These pages come closest:',
+      paginasKan: 'Whether we can do that depends on your situation, and the adviser will gladly tell you. These pages come closest:',
+      paginaRegel: '‘{t}’: {k}',
+      belAanbod: 'Shall I ask Vincent or Miriam to call you back?',
+      vraagProductSubsidie: 'Which product do you want to know about?',
+      vraagProduct: 'Happy to help. Which product do you want to know about?',
+      productChips: { zonnepanelen: 'Solar panels', thuisbatterij: 'Home battery', warmtepomp: 'Heat pump', airco: 'Air conditioning', laadpaal: 'EV charger' },
+      pastVan: {
+        zonnepanelen: 'For solar panels, it depends on your roof: its direction and pitch, shade, the space and the condition of the roof. We know for certain after the site survey at your home.',
+        thuisbatterij: 'For a home battery, it depends on how much electricity you have left over, what you use in the evening and whether there is a suitable place. We know for certain after the site survey at your home.',
+        warmtepomp: 'For a heat pump, it depends on the insulation, whether your home stays warm with water at 50 degrees, the space inside and outside and your electricity connection. We know for certain after the site survey at your home.',
+        airco: 'For air conditioning, it depends on the rooms and on a good place for the outdoor unit. We know for certain after the site survey at your home.',
+        laadpaal: 'For an EV charger, it depends on where your car is parked and what your connection can handle. We know for certain after the site survey at your home.'
+      },
+      past: 'For {p}, it depends on your home, such as the roof, the fuse box and the space. We know for certain after the site survey at your home.',
+      pastZelf: 'You can read how it works first, and the adviser goes through it with you without obligation.',
+      pastPagina: 'Read how it works', adrescheck: '', keuzehulp: '', productPagina: 'Read about this product', installLees: 'About the installation',
+      aantal: 'How many panels you need depends on how much electricity you use, the space on your roof and its orientation. The adviser works it out with you at the site survey.',
+      rekenhulp: '', hoeWerkt: 'How it works',
+      plaatsJa: 'Yes, we work in {p}, among other places. We work from Kerkrade in the south of the Netherlands.',
+      leesDeel: 'Read this section', gesprekKnop: 'Book a meeting',
+      klacht: 'That is unpleasant to hear. Tell us, so that we can put it right together.',
+      klachtBel: 'You can also call or email us yourself.',
+      klachtStoring: 'If it is about a fault, the fastest way is to report it on the fault page.',
+      mailKnop: 'Email us', contactKnop: 'Contact',
+      levensduurGeen: 'The lifespan differs per device and depends on use. How many years you can expect, the adviser tells you per device; good maintenance helps the device last longer.',
+      onderhoudPagina: 'Maintenance and faults', toestemmingPagina: 'Permission',
+      wanneer: 'You choose a free moment yourself. That can be for a site survey at your home with Serge, or for a conversation with Vincent, also at your home.',
+      wanneerSchouw: 'Site survey at my home',
+      besparingZon: 'What solar panels save you depends on your consumption, your roof and how much of the power you use yourself. I do not give an amount here. The page ‘How it works’ mentions PVGIS, a tool for estimating the yield in your area; the adviser then works it out for your situation.',
+      besparingAlg: 'What you save depends on your home, your consumption and how much of the power you use yourself. I do not give an amount here; the adviser works it out with you for your situation.',
+      opbrengstMaand: 'Yield per month', kostenPagina: 'What determines the costs',
+      vergelijkSlot: 'Which of the two suits you better, and what it costs, depends on your home. I do not compare prices here; the adviser will gladly put them side by side for you.',
+      vergelijkPagina: 'Read about {d}',
+      woning: {
+        tussenwoning: 'A terraced house has neighbours on two sides and therefore loses less heat than a house with more outer walls. Space in the garden, on the roof and at the front is often limited.',
+        hoekwoning: 'An end-of-terrace house has one outer wall more than the houses in the middle of the row. That side wall loses heat, but the free side can also give extra options for placing something.',
+        'twee-onder-een-kap': 'A semi-detached house has three free sides and one wall shared with the neighbours. Consumption is on average higher than in a terraced house.',
+        vrijstaand: 'A detached house has outer walls on all sides and on average the highest consumption of all home types. You often have the most space, but there is also more to think through.',
+        appartement: 'In an apartment you rarely decide alone, because the facade, among other things, belongs to all owners together. Consumption is on average the lowest of all home types, and that changes which steps make sense.'
+      },
+      woningSlot: 'The adviser will discuss what suits your home in a no-obligation conversation; we only know for certain after the site survey at your home.',
+      woningPagina: {},
+      merkAnder: 'The adviser will discuss with you whether another brand is possible, and which brands we use for heat pumps, air conditioning and EV chargers.',
+      prijsIndicatieGeen: 'I do not give an indication or a starting price either, because it really differs from home to home. After an advice conversation you receive a written proposal for your situation.',
+      prijsIndicatie: 'I do not give an indication or a starting price either, because it really differs from home to home. The page below explains what determines the costs; after an advice conversation you receive a written proposal for your situation.',
+      prijsBedrag: 'I do not give or confirm any amount here, because the price differs from home to home. The adviser will discuss what it would be for you in a no-obligation conversation.'
+    }
+  };
+
+  /* DATA: de woordenlijsten van de Nederlandse site (uiterstgroen.nl), zonder wat alleen voor Nederland geldt (ISDE, salderen), met de uitbreiding die het Spaans heeft
+     (aerotermia, de infinitieven bij "kunnen jullie ... installeren?") en de vergunningen zoals in het Spaans (permiso, licencia, autorizacion). */
+  const metWarmtepompWoord = (o, w) => ({ ...o, warmtepomp: { ...o.warmtepomp, w: o.warmtepomp.w.concat(w) } });
+  nl.DATA = {
+    ...DATA.nl,
+    stop: new Set(DATA.nl.stop),
+    onderwerp: metWarmtepompWoord(DATA.nl.onderwerp, ['aerotermia', 'aerothermie']),
+    syn: DATA.nl.syn.filter(s => !s[0].includes('saldering')).map(s => {
+      if (s[0].includes('isde')) return [['premie', 'tegemoetkoming', 'toeslag', 'subsidies', 'steun', 'incentive'], s[1], s[2]];
+      if (s[0].includes('toestemming')) return [['toestemming', 'autorisatie', 'licentie'], s[1], s[2]];
+      return s;
+    }),
+    aanbod: { ...DATA.nl.aanbod, INF: ['installeren', 'verkopen', 'aanbieden', 'leveren', 'plaatsen', 'monteren', 'doen'] },
+    thema: DATA.nl.thema.map(([slug, w]) => [slug, slug === 'subsidie-en-regels' ? ['subsidie', 'subsidies', 'regels', 'vergunning', 'toestemming', 'licentie', 'btw', 'voorwaarden', 'verplicht'] : w])
+  };
+  en.DATA = {
+    ...DATA.en,
+    stop: new Set(DATA.en.stop),
+    onderwerp: metWarmtepompWoord(DATA.en.onderwerp, ['aerotermia']),
+    syn: DATA.en.syn.map(s => (s[1][0] === 'permit' ? [['authorisation', 'authorization', 'licence', 'license', 'permission'], ['permit'], false] : s)),
+    aanbod: { ...DATA.en.aanbod, INF: ['install', 'sell', 'offer', 'provide', 'supply', 'fit', 'mount', 'place', 'do'] },
+    thema: DATA.en.thema.map(([slug, w]) => [slug, slug === 'subsidie-en-regels' ? w.concat(['subsidies', 'licence', 'license']) : w])
+  };
+
+  /* SLIM: de zoekregels van de Nederlandse site (uiterstgroen.nl), met de Spaanse vergunnings-, hulp- en gemeenschapswoorden en de plaatsen van de Spaanse tak */
+  const groepenNl = SLIM.nl.groepen.map(g => {
+    if (g[0] === 'subsidie') return ['subsidie', 'subsidies', 'premie', 'tegemoetkoming', 'regeling', 'bijdrage', 'steun', 'incentive', 'aftrek', 'belastingaftrek'];
+    if (g[0] === 'appartement') return ['appartement', 'flat', 'gebouw', 'blok', 'gemeenschap', 'eigenaren', 'eigenarengemeenschap', 'vve', 'huurwoning'];
+    return g;
+  });
+  nl.SLIM = {
+    ...SLIM.nl,
+    groepen: groepenNl,
+    sleutel: {
+      ...SLIM.nl.sleutel,
+      team: SLIM.nl.sleutel.team.concat(['wie zijn jullie']),
+      keurmerken: ['keurmerk', 'gecertificeerd', 'certificaat', 'certificeringen', 'certificering', 'erkend', 'erkenning', 'gehomologeerd', 'homologatie', 'geaccrediteerd', 'accreditatie', 'kwaliteitslabel', 'erkende installateur', 'geautoriseerd'],
+      spanje: SLIM.nl.sleutel.spanje.concat(['buitenland']),
+      'hulp-bij-aanvragen': ['subsidie', 'subsidies', 'premie', 'tegemoetkoming', 'regeling', 'aftrek', 'belastingaftrek', 'next generation'],
+      toestemming: ['toestemming', 'vergunning', 'licentie', 'autorisatie', 'vve', 'vereniging van eigenaren', 'gemeenschap van eigenaren', 'eigenarengemeenschap', 'verhuurder', 'huur', 'ik huur', 'huurhuis', 'huurwoning', 'huurder']
+    },
+    plaatsen: ['heerlen', 'brunssum', 'landgraaf', 'sittard', 'maastricht', 'kerkrade', 'geleen', 'roermond', 'venlo', 'weert', 'limburg', 'brabant', 'belgie', 'duitsland', 'eindhoven', 'amsterdam', 'rotterdam', 'utrecht', 'nederland', 'holland',
+      'madrid', 'barcelona', 'valencia', 'sevilla', 'malaga', 'alicante', 'murcia', 'marbella', 'benidorm', 'torrevieja', 'mallorca', 'palma', 'ibiza', 'canarias', 'tenerife', 'zaragoza', 'bilbao', 'granada', 'cadiz', 'girona', 'tarragona', 'almeria',
+      'costa del sol', 'costa blanca', 'costa brava', 'andalusie', 'catalonie', 'galicie', 'valladolid', 'cordoba', 'vigo', 'gran canaria', 'menorca', 'elche', 'estepona', 'fuengirola', 'javea', 'denia', 'calpe', 'parijs', 'frankrijk', 'portugal', 'londen', 'mexico', 'argentinie', 'colombia'],
+    offtopic: SLIM.nl.offtopic.filter(w => w !== 'nederland' && w !== 'vakantie').concat(['hotel'])
+  };
+  en.SLIM = {
+    ...SLIM.en,
+    sleutel: {
+      ...SLIM.en.sleutel,
+      spanje: SLIM.en.sleutel.spanje.concat(['abroad', 'overseas']),
+      'hulp-bij-aanvragen': SLIM.en.sleutel['hulp-bij-aanvragen'].concat(['tax deduction', 'next generation']),
+      toestemming: SLIM.en.sleutel.toestemming.concat(['authorisation', 'authorization', 'community of owners', 'owners community'])
+    },
+    plaatsen: SLIM.en.plaatsen.concat(['madrid', 'barcelona', 'valencia', 'seville', 'malaga', 'alicante', 'murcia', 'marbella', 'benidorm', 'torrevieja', 'mallorca', 'majorca', 'palma', 'ibiza', 'canary islands', 'tenerife', 'zaragoza', 'bilbao', 'granada', 'cadiz', 'girona', 'tarragona', 'almeria',
+      'costa del sol', 'costa blanca', 'costa brava', 'andalusia', 'catalonia', 'galicia', 'valladolid', 'cordoba', 'vigo', 'gran canaria', 'menorca', 'elche', 'estepona', 'fuengirola', 'javea', 'denia', 'calpe', 'portugal', 'mexico', 'argentina', 'colombia'])
+  };
+
+  /* EXTRA: de woningtypes met de Spaanse chalet en piso erbij; de rest is taal en blijft zoals voor de Nederlandse site */
+  const woningMet = (lijst, extra) => lijst.map(([k, re]) => (extra[k] ? [k, new RegExp(re.source + '|' + extra[k])] : [k, re]));
+  nl.EXTRA = { ...EXTRA.nl, woning: woningMet(EXTRA.nl.woning, { vrijstaand: '\\bchalets?\\b', appartement: '\\bpisos?\\b' }) };
+  en.EXTRA = { ...EXTRA.en, woning: woningMet(EXTRA.en.woning, { vrijstaand: '\\bchalets?\\b', appartement: '\\bpisos?\\b' }) };
+  return { nl, en };
+})();
+/* Spaanse plaatsnamen in het Nederlands en het Engels, naast SPAANS (alleen bij land 'es') */
+const SPAANS_EXTRA = {
+  nl: ['canarische eilanden', 'balearen', 'baleaarse eilanden', 'andalusie', 'catalonie', 'galicie', 'castilie', 'baskenland', 'spaanse kust'],
+  en: ['canary islands', 'balearic islands', 'balearics', 'majorca', 'seville', 'andalusia', 'catalonia', 'galicia', 'basque country', 'castile', 'spanish coast']
+};
+/* woorden voor "toonzaal": Spanje heeft er geen, en zo'n vraag hoort bij de afspraak (alleen bij land 'es') */
+const TOONZAAL = ['toonzaal', 'expositieruimte', 'tentoonstellingsruimte', 'exhibition space', 'exhibition room', 'display room', 'display space'];
 /* een bedrag in de vraag: cijfers of een getalwoord met euro, dollar of een valutateken */
 const BEDRAG_VRAAG = /€\s?\d|\$\s?\d|£\s?\d|\d[\d.,]*\s?(?:k\s?)?(?:[€$£]|(?:euro|euros|eur|dollars?|usd|dolares)\b)|\b(?:euro|euros|eur|usd)\s?\d|\b(?:honderd|duizend|tweeduizend|drieduizend|vierduizend|vijfduizend|zesduizend|zevenduizend|achtduizend|negenduizend|tienduizend|hundred|thousand|mil|cien|cientos|dos mil|tres mil|cinco mil|diez mil|cinco|vijf|tien|twintig|dertig|veertig|vijftig|five|ten|twenty|thirty|forty|fifty|hundert|tausend|eintausend|zweihundert|dreihundert|vierhundert|funfhundert|fuenfhundert|sechshundert|siebenhundert|achthundert|neunhundert|zweitausend|dreitausend|viertausend|funftausend|fuenftausend|sechstausend|siebentausend|achttausend|neuntausend|zehntausend|funf|fuenf|zehn|zwanzig|drei(?:ss|ß)ig|vierzig|funfzig|fuenfzig)\s+(?:euro|euros|eur|dollars?|dolares)\b/i;
 
-const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
-  const X = T[taal], D = DATA[taal];
+/* land: 'es' voor de Nederlandse en Engelse pagina's van de Spaanse site (window.UG.land). Dan gebruikt de motor de Spaanse tabellen in SPANJE
+   (zie hierboven) in plaats van die van de Nederlandse site (uiterstgroen.nl). Zonder land, of voor een taal zonder tabel in SPANJE (es, de), verandert er niets. */
+const maakMotor = ({ taal, land, kennis, laadZoek, laadSecties, P, UG }) => {
+  const sp = land === 'es' && SPANJE[taal] ? SPANJE[taal] : null;
+  /* de Nederlandse site (uiterstgroen.nl, met showroom, subsidiepagina's, rekenhulp, keuzehulp en adrescheck): de Nederlandse taal op de Spaanse site hoort daar niet bij */
+  const nlSite = taal === 'nl' && !sp;
+  const X = sp ? sp.T : T[taal], D = sp ? sp.DATA : DATA[taal];
+  const KWM = sp ? { ...KW, afspraak: KW.afspraak.concat(TOONZAAL) } : KW;
+  const SHOWROOM = ['showroom', 'sala de exposicion', 'exposicion', 'ausstellungsraum', 'ausstellung', 'schauraum'].concat(sp ? TOONZAAL : []);
   const pad = P || '';
   const tel = UG || { tel: '', telLink: 'tel:' };
   const st = { onderwerp: null, wacht: null, gebruikt: [], groeten: 0 };
@@ -1607,7 +1914,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
 
   /* hoofdingang: een bezoekersbericht in, een plan uit (null bij een leeg bericht). Elk antwoord krijgt 2 of 3 snelknoppen. */
   /* ---------- slim zoeken: BM25 over alle paginatekst en de bedrijfskennis (assets/chatsecties.js) ---------- */
-  const SL = SLIM[taal];
+  const SL = sp ? sp.SLIM : SLIM[taal];
   const BEDRAG = /€|\beuro|\beur\b|\bcents?\b|céntimos?|\$|£|\d\s?(?:ct|euro)\b/i;
   /* een bedrag in een bijzin achteraan: alleen dat stuk weg, zodat de volgende zin niet zonder begin staat (19-12) */
   const zonderBedragZin = z => {
@@ -1777,7 +2084,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
   const feitPlan = (f, product) => {
     const p = plan('feit', zonderBedragen(f.a) || f.a, { entry: f });
     if (f.id === 'vacatures') { p.acties.push({ t: X.belNu + ' ' + tel.tel, href: tel.telLink }, { t: X.mailKnop, href: 'mailto:' + (tel.mail || 'info@solar-specialist.es'), rand: true }, { t: X.contactKnop, href: link('contact.html'), rand: true }); return metChips(p, 'feit'); }
-    if (f.id === 'toestemming' && taal === 'nl') {
+    if (f.id === 'toestemming' && nlSite) {
       /* de pagina over toestemming van VvE of verhuurder, als die er voor dit product is */
       const hit = sec && product ? sec.s.find(sx => /toestemming/.test(sx[1]) && sec.p[sx[0]][2] === product) : null;
       const pad = hit ? sec.p[hit[0]][0] + '#' + hit[1] : 'woning/appartement.html';
@@ -1787,7 +2094,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     if (f.id === 'contact') { p.acties.push({ t: X.belNu + ' ' + tel.tel, href: tel.telLink }); }
     else if (f.u) p.acties.push({ t: X.leesMeer, href: link(f.u) });
     if (f.id === 'duur' && product) p.acties.push(...productLinks(product, [['installatie', X.installLees]]));
-    if (f.id === 'hulp-bij-aanvragen' && product && taal === 'nl') p.acties.splice(0, p.acties.length, ...productLinks(product, [['subsidie-en-regels', X.leesMeer]]));
+    if (f.id === 'hulp-bij-aanvragen' && product && nlSite) p.acties.splice(0, p.acties.length, ...productLinks(product, [['subsidie-en-regels', X.leesMeer]]));
     if (MET_BELLEN.includes(f.id)) { p.acties.push({ t: X.gesprekKnop, href: link('afspraak.html#verkoop') }); return metChips(bellen(p), 'feit'); }
     return metChips(p, 'feit');
   };
@@ -1858,7 +2165,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     st.onderwerp = d; st.wacht = null;
     const noun = X.aanbodNoun[d];
     const acties = [];
-    if (taal === 'nl') {
+    if (nlSite) {
       acties.push({ t: X.pastPagina, href: link('diensten/' + d + '/past-het-bij-mijn-huis.html') }, { t: X.adrescheck, href: link('zelf/adrescheck.html'), rand: true }, { t: X.keuzehulp, href: link('zelf/keuzehulp.html'), rand: true });
     } else {
       acties.push({ t: X.pastPagina, href: link('diensten/' + d + '/hoe-het-werkt.html') });
@@ -1882,7 +2189,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     if (product) st.onderwerp = product;
     let acties = [];
     if (product === 'zonnepanelen' || !product && !st.onderwerp) {
-      acties = taal === 'nl'
+      acties = nlSite
         ? [{ t: X.rekenhulp, href: link('zelf/rekenhulp.html') }, { t: X.opbrengstMaand, href: link('diensten/zonnepanelen/hoe-het-werkt.html#de-opbrengst-verschilt-per-maand'), rand: true }]
         : [{ t: X.opbrengstMaand, href: link('diensten/zonnepanelen/hoe-het-werkt.html#de-opbrengst-verschilt-per-maand') }, { t: X.productPagina, href: link('diensten/zonnepanelen.html'), rand: true }];
       acties.push({ t: X.gesprekKnop, href: link('afspraak.html#verkoop'), rand: true });
@@ -1942,27 +2249,27 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
   };
   const aantalPlan = () => {
     st.onderwerp = 'zonnepanelen';
-    const acties = taal === 'nl'
+    const acties = nlSite
       ? [{ t: X.rekenhulp, href: link('zelf/rekenhulp.html') }, { t: X.hoeWerkt, href: link('diensten/zonnepanelen/hoe-het-werkt.html'), rand: true }]
       : [{ t: X.hoeWerkt, href: link('diensten/zonnepanelen/hoe-het-werkt.html') }, { t: X.schouwKnop, href: link('afspraak.html#schouw'), rand: true }];
     return metChips(plan('aantal', X.aantal, { acties }), 'aantal');
   };
   const plaatsPlan = (n, tk) => {
     /* "een showroom in Spanje?" is een vraag over langskomen: die beantwoordt de afspraak */
-    if (heeft(n, ['showroom', 'sala de exposicion', 'exposicion', 'ausstellungsraum', 'ausstellung', 'schauraum'])) return null;
-    const spaans = taal === 'de' ? SPAANS.concat(SPAANS_DE) : SPAANS;
+    if (heeft(n, SHOWROOM)) return null;
+    const spaans = taal === 'de' ? SPAANS.concat(SPAANS_DE) : sp ? SPAANS.concat(SPAANS_EXTRA[taal]) : SPAANS;
     const lijst = SL.plaatsen.concat(spaans).filter(w => (' ' + n + ' ').includes(' ' + w + ' '));
     if (!lijst.length) return null;
     if (!SL.werk.some(w => tk.some(t => t.startsWith(w.trim()))) && !(taal === 'de' ? /\bin\b|\bim\b|\bnach\b|\bbei\b|\bauf\b|\bzu\b|\ban\b/ : /\bin\b|\bnaar\b|\bbij\b|\ben\b|\ben\b|\bto\b|\ba\b/).test(' ' + n + ' ')) return null;
     const plek = lijst[0];
     if (spaans.includes(plek) || plek === 'canarias') return feitPlan(feitById('spanje') || feitById('werkgebied'), null);
     const bev = ((sec.pl || {}).bevestigd || []).find(b => uniform(b) === plek);
-    if (bev) return metChips(plan('plaats', X.plaatsJa.replace('{p}', bev), { acties: [{ t: X.leesMeer, href: link(taal === 'nl' ? 'werkgebied.html' : 'contact.html') }] }), 'plaats');
+    if (bev) return metChips(plan('plaats', X.plaatsJa.replace('{p}', bev), { acties: [{ t: X.leesMeer, href: link(nlSite ? 'werkgebied.html' : 'contact.html') }] }), 'plaats');
     return feitPlan(feitById('werkgebied'), null);
   };
 
   /* ---------- woningtype, merk, indicatie, bedrag en terugbellen (20-12) ---------- */
-  const EX = EXTRA[taal];
+  const EX = sp ? sp.EXTRA : EXTRA[taal];
   const zonderAccent = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const woningType = n => { const h = EX.woning.find(([, re]) => re.test(n)); return h ? h[0] : null; };
   /* kort antwoord bij een woningtype: wat de site over dit type zegt, plus de pagina's die er zijn */
@@ -1970,14 +2277,14 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     st.wacht = null;
     const acties = [];
     if (X.woningPagina[type]) acties.push({ t: X.woningPagina[type], href: link('woning/' + type + '.html') });
-    if (taal === 'nl') acties.push({ t: X.keuzehulp, href: link('zelf/keuzehulp.html'), rand: true }, { t: X.adrescheck, href: link('zelf/adrescheck.html'), rand: true });
+    if (nlSite) acties.push({ t: X.keuzehulp, href: link('zelf/keuzehulp.html'), rand: true }, { t: X.adrescheck, href: link('zelf/adrescheck.html'), rand: true });
     acties.push({ t: X.schouwKnop, href: link('afspraak.html#schouw'), rand: true });
     return metChips(plan('woning', [X.woning[type], X.woningSlot], { acties }), 'past');
   };
   /* "werken jullie met <merk>?": het merkenfeit, plus dat de adviseur bespreekt of een ander merk kan. Nooit ja of nee over dat merk. */
   const merkPlan = async n => {
     const gevonden = n.match(EX.merk);
-    if (!gevonden || !EX.merkVraag(n) || heeft(n, KW.storing)) return null;
+    if (!gevonden || !EX.merkVraag(n) || heeft(n, KWM.storing)) return null;
     /* "tesla" is ook een auto: met een laadpaal of ander product erbij blijft het een gewone productvraag */
     const rest = n.replace(EX.merk, ' ').replace(/\s+/g, ' ');
     if (gevonden.every(m => m === 'tesla') && onderwerpen(rest, rest.split(' ').filter(Boolean)).sterk.size) return null;
@@ -2002,7 +2309,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
   /* een vervolgvraag naar een indicatie, ruwe schatting of vanafprijs: ook die noemen we niet */
   const indicatieVraag = (n, tk, ond) => {
     if (!st.prijsLaatste || !heeft(n, EX.indicatie)) return false;
-    if (heeft(n, KW.prijs)) return true;
+    if (heeft(n, KWM.prijs)) return true;
     const eigen = new Set(DIENSTEN.flatMap(d => D.onderwerp[d].w));
     /* vraagwoorden als "wanneer" of "waar" horen bij een andere vraag ("vanaf wanneer kan het?"): die laten we niet weg */
     const rest = tk.filter(t => (!D.stop.has(t) || EX.vraagwoord.includes(t)) && !EX.vul.includes(t) && !isIntentWoord(t, EX.indicatie) && !eigen.has(t));
@@ -2043,7 +2350,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     markeerGebruikt(n);
 
     /* 1. veiligheid gaat voor alles */
-    if (heeft(taal === 'nl' || taal === 'de' ? n : n.replace(/\bbrands?\b/g, ' '), KW.gevaar)) {
+    if (heeft(taal === 'nl' || taal === 'de' ? n : n.replace(/\bbrands?\b/g, ' '), KWM.gevaar)) {
       st.wacht = null;
       const ond = onderwerpen(n, tk);
       if (ond.lijst.length) st.onderwerp = ond.lijst[ond.lijst.length - 1];
@@ -2088,9 +2395,9 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
       return plan('bedankt', X.graag, { chips: [chip('afspraak'), chip('mens')] });
     }
     /* 3a. om een telefoontje vragen: direct het terugbelplan (20-12) */
-    if (wilTerugbel(n) && !heeft(n, KW.storing)) { st.wacht = null; return plan('mens', X.mensIntro); }
+    if (wilTerugbel(n) && !heeft(n, KWM.storing)) { st.wacht = null; return plan('mens', X.mensIntro); }
     /* 3b. de klant noemt zelf een bedrag: het prijsplan, zonder het bedrag te herhalen (20-12) */
-    if (BEDRAG_VRAAG.test(zonderAccent(tekst)) && !heeft(n, KW.storing)) {
+    if (BEDRAG_VRAAG.test(zonderAccent(tekst)) && !heeft(n, KWM.storing)) {
       await laadSec();
       const o0 = onderwerpen(n, tk);
       if (o0.lijst.length) st.onderwerp = o0.lijst[o0.lijst.length - 1];
@@ -2108,7 +2415,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     /* 3d. "werken jullie met <merk>?": het merkenfeit, zonder ja of nee over dat merk (20-12) */
     const merk = await merkPlan(n);
     if (merk) return merk;
-    if (tk.length <= 5 && D.doei.some(d => (' ' + n + ' ').includes(' ' + d + ' ')) && !heeft(n, KW.prijs)) return plan('doei', X.doei);
+    if (tk.length <= 5 && D.doei.some(d => (' ' + n + ' ').includes(' ' + d + ' ')) && !heeft(n, KWM.prijs)) return plan('doei', X.doei);
     if (tk.length <= 3 && jaNee(n, tk) === 'ja' || (tk.length <= 2 && jaNee(n, tk) === 'nee')) return plan('vervolg', X.vervolg, { chips: [chip('afspraak'), chip('storing'), chip('mens')] });
 
     /* 4. foutcode */
@@ -2118,7 +2425,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     /* 4a. een woningtype zonder product ("ik woon in een rijtjeshuis, wat raden jullie aan?"): kort antwoord met de pagina's (20-12) */
     {
       const wt = woningType(n);
-      if (wt && !onderwerpen(n, tk).lijst.length && !heeft(n, KW.storing) && !heeft(n, KW.prijs) && !heeft(n, KW.mens) && !heeft(n, KW.afspraak)
+      if (wt && !onderwerpen(n, tk).lijst.length && !heeft(n, KWM.storing) && !heeft(n, KWM.prijs) && !heeft(n, KWM.mens) && !heeft(n, KWM.afspraak)
           && (heeft(n, EX.advies) || (!EX.jn.test(n) && !sleutelFeiten(n).includes('toestemming')))) return woningPlan(wt);
     }
 
@@ -2136,7 +2443,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     }
 
     /* 4b. een klacht, en levensduur ("hoe lang gaat het mee") is iets anders dan de duur van de installatie */
-    if (heeft(n, SL.klacht)) return klachtPlan(heeft(n, KW.storing));
+    if (heeft(n, SL.klacht)) return klachtPlan(heeft(n, KWM.storing));
 
     /* 4c. waar werken jullie ("werken jullie in Heerlen?") */
     await laadSec();
@@ -2145,24 +2452,24 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     if (plek) return plek;
 
     /* 4d. wanneer kunnen jullie komen / hoe snel kunnen jullie / is er plek: de afspraak, niet de duur van de installatie */
-    if (!heeft(n, KW.storing) && SL.wanneer.some(r => r.test(n))) return wanneerPlan();
+    if (!heeft(n, KWM.storing) && SL.wanneer.some(r => r.test(n))) return wanneerPlan();
 
     /* 5. vaste onderwerpen: een mens, storing, prijs, schouw, verkoop, afspraak. Staat er in de kennis een vraag die er echt
           over gaat en past die goed, dan wint die. */
     const k = zoekKennis(n, st);
-    const intent = VOLGORDE.find(o => heeft(n, KW[o]));
+    const intent = VOLGORDE.find(o => heeft(n, KWM[o]));
     const ond = k.ond;
     const pv = productVan(n, tk);
     const dev = pv.product || (ond.lijst.length ? null : st.onderwerp);
     const faqVraag = k.soort === 'kennis' && !k.entry.w ? uniform(k.entry.v) : '';
     /* 5-. twee producten vergelijken ("airco of warmtepomp"): de eigen uitleg van de site per product, geen prijs */
     const prods = [...ond.sterk];
-    if (prods.length >= 2 && heeft(n, SL.vergelijk) && k.punten !== 9 && !heeft(n, KW.storing)) {
+    if (prods.length >= 2 && heeft(n, SL.vergelijk) && k.punten !== 9 && !heeft(n, KWM.storing)) {
       const faqProds = faqVraag ? DIENSTEN.filter(d => D.onderwerp[d].w.some(w => uniform(faqVraag).split(' ').includes(w))) : [];
       if (!(faqProds.length >= 2 && k.punten >= 0.7)) { const vp = vergelijkPlan(ond.lijst.filter((d, i, l) => ond.sterk.has(d) && l.indexOf(d) === i)); if (vp) return vp; }
     }
     /* 5-. besparing / terugverdientijd / opbrengst in geld: hangt af van verbruik, dak en eigen gebruik; geen bedrag */
-    if (heeft(n, SL.besparing) && !heeft(n, KW.storing) && k.punten !== 9 && !(faqVraag && heeft(faqVraag, SL.besparing) && k.punten >= 0.85)) {
+    if (heeft(n, SL.besparing) && !heeft(n, KWM.storing) && k.punten !== 9 && !(faqVraag && heeft(faqVraag, SL.besparing) && k.punten >= 0.85)) {
       return besparingPlan(pv.product || (ond.lijst.length ? null : st.onderwerp));
     }
     /* 5a. hoeveel panelen / welk vermogen: uitleg plus de rekenhulp */
@@ -2171,23 +2478,23 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     if (aantalVraag && !metFeit && (!pv.product || pv.product === 'zonnepanelen') && k.punten !== 9) return aantalPlan();
     /* 5b. "past het bij mijn huis?": eerst vragen om welk product het gaat; met een product is een passende vraag uit de kennis beter */
     /* 5b-. "is er subsidie?" zonder product en zonder onderwerp: eerst vragen om welk product het gaat */
-    if (heeft(n, SL.subsidie) && tk.length <= 6 && !pv.product && !ond.lijst.length && !st.onderwerp && !heeft(n, KW.storing) && !heeft(n, KW.prijs) && k.punten !== 9) {
+    if (heeft(n, SL.subsidie) && tk.length <= 6 && !pv.product && !ond.lijst.length && !st.onderwerp && !heeft(n, KWM.storing) && !heeft(n, KWM.prijs) && k.punten !== 9) {
       st.wacht = { t: 'subsidie', q: tekst };
       const p = plan('vraagProduct', X.vraagProductSubsidie, {});
       p.chips = DIENSTEN.map(d => X.productChips[d]);
       return p;
     }
     const ookZo = SL.ook.some(r => r.test(n));
-    if ((heeft(n, SL.past) || ookZo) && !heeft(n, KW.storing) && !heeft(n, KW.prijs) && k.punten !== 9 && !(faqVraag && pv.product && !ookZo)) {
+    if ((heeft(n, SL.past) || ookZo) && !heeft(n, KWM.storing) && !heeft(n, KWM.prijs) && k.punten !== 9 && !(faqVraag && pv.product && !ookZo)) {
       return dev ? pastPlan(dev) : vraagProductPlan();
     }
     /* 5c. bedrijfskennis: duur, garantie, onderhoud, merken, contact, team, ...; een vraag uit de kennis die er precies over gaat wint */
     const dienstVraag = !!aanbodVraag(tk);
-    for (const id of (heeft(n, KW.prijs) ? [] : sleutelFeiten(n))) {
+    for (const id of (heeft(n, KWM.prijs) ? [] : sleutelFeiten(n))) {
       const f = feitById(id);
       if (!f) continue;
       /* "een showroom in Spanje?" gaat over langskomen, niet over werken in Spanje: dat beantwoordt de afspraak (Spaans: geen showroom in Spanje) */
-      if (id === 'spanje' && heeft(n, ['showroom', 'sala de exposicion', 'exposicion', 'ausstellungsraum', 'ausstellung', 'schauraum'])) continue;
+      if (id === 'spanje' && heeft(n, SHOWROOM)) continue;
       if (k.punten === 9) break;
       if (!dienstVraag && FAQ_EERST.includes(id) && faqVraag && heeft(faqVraag, sleutelLijsten[id])) break;
       /* een algemeen antwoord over regels en hulp mag een specifiek onderdeel (VvE, comunidad, vergunning) niet opslokken */
@@ -2204,8 +2511,8 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     if (ond.lijst.length) st.onderwerp = ond.lijst[ond.lijst.length - 1];
     if (intent) {
       const wint = k.soort === 'kennis' && !k.entry.w
-        && heeft(uniform(k.entry.v), KW[intent])
-        && (k.punten >= 9 || k.gedekt.filter(t => !isIntentWoord(t, KW[intent])).length >= (intent === 'mens' ? 2 : 1));
+        && heeft(uniform(k.entry.v), KWM[intent])
+        && (k.punten >= 9 || k.gedekt.filter(t => !isIntentWoord(t, KWM[intent])).length >= (intent === 'mens' ? 2 : 1));
       if (!wint) {
         const o = ond.lijst.length ? ond.lijst[ond.lijst.length - 1] : st.onderwerp;
         if (intent === 'mens') return plan('mens', X.mensIntro);
@@ -2290,7 +2597,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
 
 /* In node (geen document) alleen de logica beschikbaar maken voor tests. */
 if (typeof document === 'undefined') {
-  if (typeof module !== 'undefined') module.exports = { T, DATA, KW, herken, norm, uniform, gelijk, maakMotor, korter };
+  if (typeof module !== 'undefined') module.exports = { T, DATA, KW, SLIM, EXTRA, SPANJE, herken, norm, uniform, gelijk, maakMotor, korter };
   return;
 }
 
@@ -2299,7 +2606,8 @@ const start = () => {
   if (document.querySelector('.chat-wortel')) return;
   const kies = t => (T[t] ? t : null);
   const taal = kies(window.TAAL) || kies(String(document.documentElement.lang || '').slice(0, 2).toLowerCase()) || 'nl';
-  const X = T[taal];
+  const land = (window.UG && window.UG.land) || null;
+  const X = (land === 'es' && SPANJE[taal] ? SPANJE[taal].T : T[taal]);
   const P = window.P || '';
   const UG = window.UG || { tel: '+31 6 48 25 42 39', telLink: 'tel:+31648254239', mail: 'info@solar-specialist.es' };
   const kalm = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -2497,7 +2805,7 @@ const start = () => {
     weesChips();
     bezoeker(tekst);
     return beurt(async () => {
-      if (!motor) motor = maakMotor({ taal, kennis: await laadKennis(), laadZoek, laadSecties, P, UG });
+      if (!motor) motor = maakMotor({ taal, land, kennis: await laadKennis(), laadZoek, laadSecties, P, UG });
       const plan = await motor.vraag(tekst);
       if (!plan || !plan.terugvraag) laatsteVraag = tekst; // een "ja" op "zal ik u laten bellen?" is zelf geen vraag
       return plan;

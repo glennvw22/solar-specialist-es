@@ -397,21 +397,23 @@ tr:last-child td{border-bottom:0}
  .zoekknop,.thema.koptema button{width:32px;height:32px}
  .kopbalk .hamburger{width:36px;height:32px}
 }
-/* drie taalknoppen (NL, ES, DE, sinds 22-12-2026): op telefoons tot 440 pixels iets krapper, zodat de kop op elke breedte past
-   (gemeten van 320 tot 1440 pixels). Het logo blijft vanaf 375 pixels even groot; de volgorde van deze regels telt. */
-@media(max-width:440px){
+/* vier taalknoppen (NL, EN, ES, DE, sinds 22-12-2026): smallere knoppen op elke breedte, en op telefoons tot 450 pixels nog krapper
+   met een kleiner logo tot 374 pixels, zodat de kop op elke breedte past (gemeten op elke breedte van 320 tot 1440 pixels, in alle
+   vier de talen, minstens 7 pixels ruimte rechts). De volgorde van deze regels telt. */
+.taal a{padding:5px 4px}
+@media(max-width:450px){
  .kopbalk>.breed{gap:8px}
- .kopbalk .rechts{gap:4px}
- .taal a{padding:5px 5px}
+ .kopbalk .rechts{gap:3px}
+ .taal a{padding:5px 3px;font-size:12px}
 }
 @media(min-width:361px) and (max-width:374px){
- .logo.solar img{height:42px;margin:-3px 0}
+ .logo.solar img{height:38px;margin:0}
 }
-@media(max-width:359px){
- .logo.solar img{height:38px;margin:-1px 0}
+@media(max-width:360px){
+ .logo.solar img{height:34px;margin:1px 0}
 }
 @media(max-width:330px){
- .taal a{padding:5px 4px}
+ .taal a{padding:5px 2px}
 }
 .contactblok{display:grid;gap:12px;justify-items:start}
 .contactblok h3{font-family:var(--kop);font-weight:500;font-size:24px;letter-spacing:-.01em}

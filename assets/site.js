@@ -159,19 +159,5 @@ if (st) {
 }
 window.addEventListener('hashchange', () => { if (wz || st || filter || veld) location.reload(); });
 
-/* TAALHINT (niet vertalen): bezoekers met een andere browsertaal krijgen eenmalig de vraag of ze de site in het Engels of Spaans willen lezen. */
-try {
-  $$('.taal a').forEach(a => a.addEventListener('click', () => localStorage.setItem('ug-taal', a.lang)));
-  const tekstenHint = { es: ['¿Prefiere leer esta web en español?', 'Español', 'Seguir en neerlandés'], en: ['Prefer to read this website in English?', 'English', 'Stay on Dutch'] };
-  const taal = (navigator.language || '').slice(0, 2).toLowerCase(), doel = taal === 'es' ? 'es' : taal && taal !== 'nl' ? 'en' : '';
-  const link = doel && $(`.taal a[lang="${doel}"]`);
-  if (document.documentElement.lang === 'nl' && link && !localStorage.getItem('ug-taal')) {
-    const [vraag, ja, nee] = tekstenHint[doel], balk = document.createElement('div');
-    balk.className = 'taalhint';
-    balk.innerHTML = `<div class="breed"><span>${vraag}</span><a class="knop" href="${link.getAttribute('href')}" lang="${doel}">${ja}</a><button type="button" class="knop rand">${nee}</button></div>`;
-    $('button', balk).addEventListener('click', () => { localStorage.setItem('ug-taal', 'nl'); balk.hidden = true; });
-    $('a', balk).addEventListener('click', () => localStorage.setItem('ug-taal', doel));
-    document.body.prepend(balk);
-  }
-} catch (e) { /* zonder opslag geen hint */ }
+/* geen taalbalk op de live site */
 })();
