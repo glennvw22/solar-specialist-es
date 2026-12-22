@@ -1,0 +1,75 @@
+/* Chatvenster van Uiterst Groen. Alleen de variabelen van site.css, alle klassen met chat- ervoor. */
+.chat-wortel{--chat-onder:0px;font-family:var(--ui);color:var(--tekst)}
+@media(max-width:680px){.chat-wortel{--chat-onder:72px}}
+.chat-wortel *,.chat-wortel *::before,.chat-wortel *::after{box-sizing:border-box}
+
+/* ronde knop */
+.chat-knop{position:fixed;right:20px;bottom:calc(var(--chat-onder) + 20px);z-index:45;width:56px;height:56px;padding:0;border:0;border-radius:50%;background:var(--accent);color:var(--accent-op);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.28);transition:transform .2s,filter .2s}
+.chat-knop:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.chat-knop:focus-visible,.chat-sluit:focus-visible,.chat-chip:focus-visible,.chat-actie:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:680px){
+  .chat-knop{right:14px;bottom:calc(var(--chat-onder) + 14px)}
+  .chat-wortel.chat-open .chat-knop{display:none}
+}
+
+/* paneel */
+.chat-paneel{position:fixed;right:20px;bottom:calc(var(--chat-onder) + 88px);z-index:60;width:380px;height:560px;max-width:calc(100vw - 24px);max-height:calc(100vh - 110px);display:flex;flex-direction:column;background:var(--kaart);color:var(--tekst);border:1px solid var(--lijn);border-radius:var(--straal);box-shadow:0 14px 44px rgba(0,0,0,.3);overflow:hidden;animation:chat-in .22s ease-out}
+.chat-paneel[hidden]{display:none}
+@keyframes chat-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(max-width:680px){
+  .chat-paneel{left:8px;right:8px;top:8px;bottom:8px;width:auto;height:auto;max-width:none;max-height:none}
+}
+
+/* kop */
+.chat-kop{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:16px 16px 14px 18px;background:var(--kaart2);border-bottom:1px solid var(--lijn)}
+.chat-koptekst{min-width:0}
+.chat-titel{margin:0;font-family:var(--ui);font-size:18px;font-weight:700;line-height:1.25;color:var(--tekst)}
+.chat-sub{margin:4px 0 0;font-size:14px;line-height:1.4;color:var(--zacht)}
+.chat-sluit{flex:none;width:40px;height:40px;margin:-6px -6px 0 0;padding:0;border:0;border-radius:50%;background:transparent;color:var(--tekst);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.chat-sluit:hover{background:var(--lijn)}
+
+/* berichten */
+.chat-berichten{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding:16px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.chat-bericht{max-width:88%;min-width:0;padding:11px 14px;border-radius:14px;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.chat-site{align-self:flex-start;background:var(--kaart2);border:1px solid var(--lijn);color:var(--tekst);border-bottom-left-radius:4px}
+.chat-bezoeker{align-self:flex-end;background:var(--accent);color:var(--accent-op);border-bottom-right-radius:4px}
+.chat-breed{max-width:100%;width:100%}
+.chat-tekst{margin:0}
+.chat-tekst+.chat-tekst,.chat-tekst+.chat-acties,.chat-tekst+.chips,.chat-tekst+.chat-form,.chat-form+.chat-tekst,.chat-acties+.chips{margin-top:10px}
+.chat-klein{font-size:13.5px;color:var(--zacht)}
+.chat-gevaar{font-weight:700;color:var(--rood)}
+.chat-acties{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chat-tekst+.chat-acties{margin-top:12px}
+.chat-actie{text-decoration:none;white-space:normal;text-align:center;line-height:1.3}
+
+/* snelknoppen */
+.chat-chips{gap:8px}
+.chat-chip{font-family:var(--ui);color:var(--tekst);line-height:1.3;text-align:left;max-width:100%;white-space:normal;border-radius:18px}
+.chat-bericht .chat-chips{margin-top:12px}
+
+/* formulier in het gesprek (de velden zelf komen van .veld in site.css) */
+.chat-form{display:flex;flex-direction:column;gap:12px}
+.chat-form .veld{min-width:0;font-size:13.5px}
+.chat-form .veld textarea{height:96px;padding:12px 16px;line-height:1.45}
+.chat-form .veld input:disabled,.chat-form .veld textarea:disabled{opacity:.6;cursor:default}
+.chat-verstuur{align-self:flex-start}
+.chat-verstuur:disabled{opacity:.6;cursor:default}
+
+/* invoerregel */
+.chat-invoer{display:flex;align-items:flex-end;gap:8px;padding:12px 16px;border-top:1px solid var(--lijn);background:var(--kaart)}
+.chat-invoerveld{flex:1;min-width:0}
+.chat-stuur{flex:none;height:52px}
+.chat-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.chat-voet{margin:0;padding:0 16px 12px;font-size:12.5px;line-height:1.45;color:var(--zacht);background:var(--kaart)}
+
+/* aan het typen */
+.chat-typen{display:flex;gap:5px;padding:14px 16px}
+.chat-punt{width:7px;height:7px;border-radius:50%;background:var(--zacht);animation:chat-punt 1.1s infinite ease-in-out}
+.chat-punt:nth-child(2){animation-delay:.15s}
+.chat-punt:nth-child(3){animation-delay:.3s}
+@keyframes chat-punt{0%,80%,100%{opacity:.3}40%{opacity:1}}
+
+@media(prefers-reduced-motion:reduce){
+  .chat-wortel *,.chat-wortel *::before,.chat-wortel *::after{animation:none!important;transition:none!important}
+  .chat-knop:hover{transform:none}
+}
