@@ -1,4 +1,4 @@
-/* Chatvenster van Uiterst Groen Energietechniek .
+/* Chatvenster van Solar Specialist .
    Eén IIFE, geen bibliotheken, niets in localStorage of cookies.
    De bot geeft zelf antwoorden in zinnen. De kennis komt uit assets/chatkennis.js (vraag-antwoordparen die
    bij het bouwen uit de pagina's van de site zijn gehaald); foutcodes komen uit assets/zoekindex.js.
@@ -9,7 +9,7 @@
 /* ---------- teksten ---------- */
 const T = {
   nl: {
-    open: 'Chat openen', sluit: 'Chat sluiten', titel: 'Uiterst Groen',
+    open: 'Chat openen', sluit: 'Chat sluiten', titel: 'Solar Specialist',
     sub: 'Stel uw vraag. Liever een mens? Dat kan altijd.',
     voet: 'Deze assistent geeft vaste antwoorden uit de site.',
     hallo: 'Goedendag. Waar kan ik u mee helpen?',
@@ -20,7 +20,7 @@ const T = {
     },
     label: 'Uw vraag', plaats: 'Typ uw vraag', stuur: 'Verstuur',
     gevaar: 'Bij brand of direct gevaar: bel 112.',
-    afspraak: 'De showroom aan de Markt 10B in Kerkrade is alleen open op afspraak. Zomaar binnenlopen kan niet.',
+    afspraak: 'Het adviesgesprek is bij u thuis, op afspraak.',
     afspraakKnop: 'Maak een afspraak',
     schouw: 'Bij een schouw komt Serge bij u thuis kijken naar uw dak, meterkast en de plek van de installatie.',
     schouwKnop: 'Kies een moment',
@@ -54,7 +54,7 @@ const T = {
     vervolg: 'Waar kan ik u mee helpen?',
     graag: 'Graag gedaan. Kan ik u nog ergens mee helpen?',
     doei: 'Tot ziens, en een fijne dag nog.',
-    wie: 'Ik ben de digitale assistent van Uiterst Groen. Ik geef vaste antwoorden uit de site, en een mens spreken kan altijd.',
+    wie: 'Ik ben de digitale assistent van Solar Specialist. Ik geef vaste antwoorden uit de site, en een mens spreken kan altijd.',
     koopQ: {
       woning: 'Is het een koopwoning?', zonnepanelen: 'Heeft u al zonnepanelen?', schaduw: 'Is uw dak vrij van schaduw?',
       cv: 'Heeft u nu een cv-ketel op gas?', oprit: 'Heeft u een eigen oprit of garage?', koelen: 'Wilt u de ruimte ook koelen in de zomer?'
@@ -69,7 +69,7 @@ const T = {
     formKnop: 'Naar de contactpagina'
   },
   en: {
-    open: 'Open chat', sluit: 'Close chat', titel: 'Uiterst Groen',
+    open: 'Open chat', sluit: 'Close chat', titel: 'Solar Specialist',
     sub: 'Ask your question. Prefer a person? You can always do that.',
     voet: 'This assistant gives fixed answers from the site.',
     hallo: 'Good day. How can I help you?',
@@ -80,7 +80,7 @@ const T = {
     },
     label: 'Your question', plaats: 'Type your question', stuur: 'Send',
     gevaar: 'In case of fire or immediate danger, call 112.',
-    afspraak: 'The showroom at Markt 10B in Kerkrade is open by appointment only. You cannot just walk in.',
+    afspraak: 'The advice meeting is at your home, by appointment.',
     afspraakKnop: 'Make an appointment',
     schouw: 'For a site survey, Serge comes to your home to look at your roof, meter cupboard and the place for the installation.',
     schouwKnop: 'Choose a time',
@@ -114,7 +114,7 @@ const T = {
     vervolg: 'How can I help you?',
     graag: 'You are welcome. Can I help you with anything else?',
     doei: 'Goodbye, and have a nice day.',
-    wie: 'I am the digital assistant of Uiterst Groen. I give fixed answers from the site, and you can always speak to a person.',
+    wie: 'I am the digital assistant of Solar Specialist. I give fixed answers from the site, and you can always speak to a person.',
     koopQ: {
       woning: 'Is it a home you own?', zonnepanelen: 'Do you already have solar panels?', schaduw: 'Is your roof free of shade?',
       cv: 'Do you now have a gas central heating boiler?', oprit: 'Do you have your own driveway or garage?', koelen: 'Do you also want to cool the room in summer?'
@@ -129,7 +129,7 @@ const T = {
     formKnop: 'Go to the contact page'
   },
   es: {
-    open: 'Abrir el chat', sluit: 'Cerrar el chat', titel: 'Uiterst Groen',
+    open: 'Abrir el chat', sluit: 'Cerrar el chat', titel: 'Solar Specialist',
     sub: 'Haga su pregunta. ¿Prefiere hablar con una persona? Siempre es posible.',
     voet: 'Este asistente da respuestas fijas basadas en la información de esta web. Si lo prefiere, puede hablar siempre con una persona.',
     hallo: 'Hola. ¿En qué puedo ayudarle?',
@@ -174,7 +174,7 @@ const T = {
     vervolg: '¿En qué puedo ayudarle?',
     graag: 'De nada. ¿Puedo ayudarle en algo más?',
     doei: 'Hasta pronto, y que tenga un buen día.',
-    wie: 'Soy el asistente digital de Uiterst Groen. Doy respuestas fijas basadas en la información de la web, y siempre puede hablar con una persona.',
+    wie: 'Soy el asistente digital de Solar Specialist. Doy respuestas fijas basadas en la información de la web, y siempre puede hablar con una persona.',
     koopQ: {
       woning: '¿Es una vivienda de su propiedad?', zonnepanelen: '¿Ya tiene paneles solares?', schaduw: '¿Está su tejado libre de sombras?',
       cv: '¿Tiene ahora una caldera de gas?', oprit: '¿Tiene entrada propia o garaje?', koelen: '¿Quiere también refrigerar la estancia en verano?'
@@ -189,7 +189,7 @@ const T = {
     formKnop: 'Ir a la página de contacto'
   },
   de: {
-    open: 'Chat öffnen', sluit: 'Chat schließen', titel: 'Uiterst Groen',
+    open: 'Chat öffnen', sluit: 'Chat schließen', titel: 'Solar Specialist',
     sub: 'Stellen Sie Ihre Frage. Lieber mit einer Person sprechen? Das ist jederzeit möglich.',
     voet: 'Dieser Assistent gibt feste Antworten auf Grundlage der Informationen dieser Website. Wenn Sie möchten, können Sie jederzeit mit einer Person sprechen.',
     hallo: 'Guten Tag. Wie kann ich Ihnen helfen?',
@@ -234,7 +234,7 @@ const T = {
     vervolg: 'Wie kann ich Ihnen helfen?',
     graag: 'Gern geschehen. Kann ich Ihnen noch bei etwas helfen?',
     doei: 'Auf Wiedersehen, und noch einen schönen Tag.',
-    wie: 'Ich bin der digitale Assistent von Uiterst Groen. Ich gebe feste Antworten auf Grundlage der Informationen der Website, und Sie können jederzeit mit einer Person sprechen.',
+    wie: 'Ich bin der digitale Assistent von Solar Specialist. Ich gebe feste Antworten auf Grundlage der Informationen der Website, und Sie können jederzeit mit einer Person sprechen.',
     koopQ: {
       woning: 'Ist es eine Immobilie in Ihrem Eigentum?', zonnepanelen: 'Haben Sie bereits Solarmodule?', schaduw: 'Ist Ihr Dach frei von Schatten?',
       cv: 'Haben Sie derzeit einen Gaskessel?', oprit: 'Haben Sie eine eigene Einfahrt oder Garage?', koelen: 'Möchten Sie den Raum im Sommer auch kühlen?'
@@ -673,7 +673,7 @@ const SLIM = {
       contact: ['telefoonnummer', 'telefoon nummer', 'mailadres', 'mail adres', 'e mail', 'email', 'emailadres', 'bereikbaar', 'jullie nummer', 'nummer van jullie', 'hoe bereik'],
       werkgebied: ['werkgebied', 'waar werken jullie', 'waar werkt u', 'in welke plaatsen', 'in welke regio', 'welke regio', 'welke plaatsen', 'welke gemeenten'],
       team: ['wie is serge', 'wie is vincent', 'wie is miriam', 'wie zijn serge', 'eigenaar', 'wie runt', 'wie spreek ik', 'wie zit er achter'],
-      'wat-doen-wij': ['wat doen jullie', 'wat doet u', 'wat bieden jullie aan', 'wat bieden jullie', 'wat is uiterst groen', 'wat voor bedrijf', 'waar zijn jullie mee bezig', 'wat doet uiterst groen'],
+      'wat-doen-wij': ['wat doen jullie', 'wat doet u', 'wat bieden jullie aan', 'wat bieden jullie', 'wat is solar specialist', 'wat voor bedrijf', 'waar zijn jullie mee bezig', 'wat doet solar specialist'],
       klantportaal: ['klantportaal', 'inloggen', 'inlog', 'mijn dossier', 'mijn account', 'portaal', 'online tekenen', 'mijn offerte online'],
       keurmerken: ['keurmerk', 'gecertificeerd', 'certificaat', 'certificeringen', 'erkend', 'installq', 'erkenning'],
       reviews: ['review', 'reviews', 'ervaringen', 'beoordelingen', 'referenties', 'recensies', 'tevreden klanten'],
@@ -706,7 +706,7 @@ const SLIM = {
       /\b(buurman|buurvrouw|buren|vriend|vriendin|kennis|familie|zwager|schoonzus|broer|zus|collega|buurvrouwen)\b.*\b(heeft|hebben|kreeg|kregen|liet|lieten)\b.*\b(van jullie|bij jullie|door jullie|jullie)\b/
     ],
     vergelijk: ['of$', 'verschil', 'versus', 'vs$', 'beter', 'goedkoper', 'duurder', 'zuiniger', 'vergelijk', 'tegenover', 'liever', 'efficienter dan', 'zuiniger dan', 'welke is beter', 'welke van'],
-    kan: ['kunnen jullie', 'kunt u', 'kan uiterst groen', 'doen jullie', 'bieden jullie', 'zijn jullie in staat'],
+    kan: ['kunnen jullie', 'kunt u', 'kan solar specialist', 'doen jullie', 'bieden jullie', 'zijn jullie in staat'],
     aantal: [['hoeveel', 'aantal', 'welk vermogen', 'welke vermogen', 'welke grootte', 'hoe groot', 'hoe veel', 'welke capaciteit', 'hoe veel'], ['paneel', 'panelen', 'zonnepanelen', 'zonnepaneel', 'vermogen', 'kwp', 'wattpiek', 'watt piek', 'wp$']],
     werk: ['werk', 'kom', 'actief', 'installeer', 'plaats', 'regio', 'werkgebied', 'gebied', 'buurt', 'omgeving', 'lever', 'bedien', 'bezoek', 'ver ', 'rijden', 'komen'],
     plaatsen: ['heerlen', 'brunssum', 'landgraaf', 'sittard', 'maastricht', 'kerkrade', 'geleen', 'roermond', 'venlo', 'weert', 'valkenburg', 'voerendaal', 'simpelveld', 'eijsden', 'meerssen', 'stein', 'schinnen', 'nuth', 'echt', 'susteren', 'beek', 'gulpen', 'vaals', 'aachen', 'aken', 'herzogenrath', 'eindhoven', 'tilburg', 'breda', 'den bosch', 'helmond', 'amsterdam', 'rotterdam', 'utrecht', 'den haag', 'groningen', 'zwolle', 'arnhem', 'nijmegen', 'limburg', 'brabant', 'belgie', 'duitsland', 'hasselt', 'genk', 'luik', 'liege', 'leiden', 'haarlem', 'almere', 'enschede', 'apeldoorn', 'leeuwarden', 'zeeland', 'friesland', 'drenthe', 'overijssel', 'gelderland', 'flevoland', 'noord holland', 'zuid holland'],
@@ -744,7 +744,7 @@ const SLIM = {
       contact: ['phone number', 'telephone number', 'email address', 'mail address', 'e mail', 'email', 'your number', 'reach you', 'contact details', 'how can i contact'],
       werkgebied: ['service area', 'work area', 'working area', 'where do you work', 'which towns', 'which areas', 'which regions', 'do you cover', 'do you serve', 'coverage area', 'where do you operate'],
       team: ['who is serge', 'who is vincent', 'who is miriam', 'the owner', 'who owns', 'who runs', 'who will i speak', 'who is behind'],
-      'wat-doen-wij': ['what do you do', 'what do you offer', 'what does uiterst', 'what kind of company', 'what company', 'what is uiterst groen', 'what services do you'],
+      'wat-doen-wij': ['what do you do', 'what do you offer', 'what does uiterst', 'what kind of company', 'what company', 'what is solar specialist', 'what services do you'],
       klantportaal: ['customer portal', 'client portal', 'log in', 'login', 'my account', 'my file', 'sign in', 'sign my quote', 'portal'],
       keurmerken: ['certified', 'certification', 'certificate', 'accredit', 'quality mark', 'approved installer', 'accreditation'],
       reviews: ['review', 'reviews', 'ratings', 'testimonial', 'experiences', 'references'],
@@ -883,7 +883,7 @@ const SLIM = {
       contact: ['telefonnummer', 'telefon nummer', 'rufnummer', 'mailadresse', 'mail adresse', 'e mail adresse', 'emailadresse', 'email', 'e mail', 'mail$', 'per mail', 'kontaktdaten', 'kontaktangaben', 'kontaktinformationen', 'erreichbar', 'erreichbarkeit', 'wie erreiche ich', 'wie kann ich sie erreichen', 'wie kann ich sie kontaktieren', 'wie kontaktiere ich', 'ihre nummer', 'ihre telefonnummer', 'ihre mailadresse'],
       werkgebied: ['einsatzgebiet', 'arbeitsgebiet', 'servicegebiet', 'wo arbeiten sie', 'wo sind sie tatig', 'in welchen stadten', 'in welchen orten', 'in welchen regionen', 'in welchen gebieten', 'welche regionen', 'welche stadte', 'welche gebiete', 'welche orte', 'wo operieren sie', 'wo sind sie aktiv', 'in welcher region', 'wo installieren sie', 'in welchen gemeinden'],
       team: ['wer ist serge', 'wer ist vincent', 'wer ist miriam', 'wer sind serge', 'wer ist der inhaber', 'der inhaber', 'inhaber', 'wer leitet', 'wer fuhrt', 'mit wem rede', 'wer steckt dahinter', 'geschaftsfuhrer'],
-      'wat-doen-wij': ['was machen sie', 'was bieten sie an', 'was bieten sie', 'was ist uiterst groen', 'was fur ein unternehmen', 'was fur eine firma', 'welche leistungen', 'welche dienstleistungen', 'womit beschaftigen sie sich', 'was machen sie genau', 'was ist solar specialist', 'was macht solar specialist'],
+      'wat-doen-wij': ['was machen sie', 'was bieten sie an', 'was bieten sie', 'was ist solar specialist', 'was fur ein unternehmen', 'was fur eine firma', 'welche leistungen', 'welche dienstleistungen', 'womit beschaftigen sie sich', 'was machen sie genau', 'was ist solar specialist', 'was macht solar specialist'],
       klantportaal: ['kundenportal', 'kundenkonto', 'kunden portal', 'login', 'log in', 'einloggen', 'mein konto', 'mein account', 'mein kundenkonto', 'meine akte', 'mein vorgang', 'portal', 'angebot online unterschreiben', 'online unterschreiben', 'online unterzeichnen'],
       keurmerken: ['gutesiegel', 'zertifiziert', 'zertifikat', 'zertifikate', 'zertifizierung', 'zugelassen', 'zulassung', 'qualitatssiegel', 'anerkannt', 'anerkennung', 'autorisierter installateur', 'autorisiert', 'akkreditiert', 'akkreditierung', 'installq'],
       reviews: ['bewertung', 'bewertungen', 'rezension', 'rezensionen', 'erfahrungen', 'erfahrungsberichte', 'referenzen', 'kundenstimmen', 'testimonial', 'zufriedene kunden', 'meinungen'],
@@ -949,14 +949,14 @@ Object.assign(T.nl, {
   pastPagina: 'Past het bij mijn huis?', adrescheck: 'Adrescheck', keuzehulp: 'Keuzehulp', productPagina: 'Lees over dit product', installLees: 'Over de installatie',
   aantal: 'Hoeveel panelen u nodig heeft, hangt af van wat u zelf aan stroom gebruikt, van de ruimte op uw dak en van de ligging. De rekenhulp geeft een eerste schatting van uw eigen verbruik. Wat er op uw dak past, bekijkt de adviseur bij de opname.',
   rekenhulp: 'Rekenhulp', hoeWerkt: 'Hoe het werkt',
-  plaatsJa: 'Ja, wij werken onder meer in {p}. Wij werken vanuit Kerkrade in Zuid-Limburg.',
+  plaatsJa: 'Ja, wij werken onder meer in {p}.',
   leesDeel: 'Lees dit onderdeel', gesprekKnop: 'Plan een gesprek',
   klacht: 'Vervelend om te horen. Vertel het ons, dan lossen we het samen op.',
   klachtBel: 'U kunt ons ook zelf bellen of mailen.',
   klachtStoring: 'Gaat het om een storing, dan meldt u die het snelst via de storingspagina.',
   mailKnop: 'Mail ons', contactKnop: 'Contact',
   levensduurGeen: 'De levensduur verschilt per apparaat en hangt af van het gebruik. Hoeveel jaar u kunt verwachten, vertelt de adviseur u per apparaat; goed onderhoud helpt het apparaat langer mee te gaan.',
-  onderhoudPagina: 'Onderhoud en storingen', toestemmingPagina: 'Toestemming van VvE of verhuurder',
+  onderhoudPagina: 'Onderhoud en storingen', toestemmingPagina: 'Toestemming van eigenaars of verhuurder',
   wanneer: 'U kiest zelf een vrij moment. Dat kan voor een schouw bij u thuis met Serge, of voor een gesprek met Vincent, in de showroom of bij u thuis.',
   wanneerSchouw: 'Schouw bij mij thuis',
   besparingZon: 'Wat zonnepanelen u opleveren, hangt af van uw verbruik, uw dak en hoeveel van de stroom u zelf gebruikt. Een bedrag noem ik hier niet. De rekenhulp laat zien hoeveel stroom u zelf gebruikt; de adviseur rekent het daarna voor uw situatie door.',
@@ -1003,7 +1003,7 @@ Object.assign(T.en, {
   pastPagina: 'Read how it works', adrescheck: '', keuzehulp: '', productPagina: 'Read about this product', installLees: 'About the installation',
   aantal: 'How many panels you need depends on how much electricity you use, the space on your roof and its orientation. The adviser works it out with you at the site survey.',
   rekenhulp: '', hoeWerkt: 'How it works',
-  plaatsJa: 'Yes, we work in {p}, among other places. We work from Kerkrade in the south of the Netherlands.',
+  plaatsJa: 'Yes, we work in {p}, among other places.',
   leesDeel: 'Read this section', gesprekKnop: 'Book a meeting',
   klacht: 'That is unpleasant to hear. Tell us, so that we can put it right together.',
   klachtBel: 'You can also call or email us yourself.',
@@ -1053,7 +1053,7 @@ Object.assign(T.es, {
   pastPagina: 'Leer cómo funciona', adrescheck: '', keuzehulp: '', productPagina: 'Leer sobre este producto', installLees: 'Sobre la instalación',
   aantal: 'Cuántos paneles necesita depende de cuánta electricidad consume, del espacio de su tejado y de su orientación. El asesor lo calcula con usted en la visita técnica.',
   rekenhulp: '', hoeWerkt: 'Cómo funciona',
-  plaatsJa: 'Sí, trabajamos, entre otros lugares, en {p}. Trabajamos desde Kerkrade, en el sur de los Países Bajos.',
+  plaatsJa: 'Sí, trabajamos, entre otros lugares, en {p}.',
   leesDeel: 'Leer este apartado', gesprekKnop: 'Concertar una reunión',
   klacht: 'Lamentamos oírlo. Cuéntenoslo, para que lo solucionemos juntos.',
   klachtBel: 'También puede llamarnos o escribirnos usted mismo.',
@@ -1104,7 +1104,7 @@ Object.assign(T.de, {
   pastPagina: 'Nachlesen, wie es funktioniert', adrescheck: '', keuzehulp: '', productPagina: 'Über dieses Produkt lesen', installLees: 'Über die Installation',
   aantal: 'Wie viele Solarmodule Sie brauchen, hängt davon ab, wie viel Strom Sie verbrauchen, vom Platz auf Ihrem Dach und von seiner Ausrichtung. Der Berater berechnet es mit Ihnen beim Vor-Ort-Termin.',
   rekenhulp: '', hoeWerkt: 'So funktioniert es',
-  plaatsJa: 'Ja, wir arbeiten unter anderem in {p}. Wir arbeiten von Kerkrade aus, im Süden der Niederlande.',
+  plaatsJa: 'Ja, wir arbeiten unter anderem in {p}.',
   leesDeel: 'Diesen Abschnitt lesen', gesprekKnop: 'Gespräch vereinbaren',
   klacht: 'Das tut uns leid. Erzählen Sie es uns, damit wir es gemeinsam lösen können.',
   klachtBel: 'Sie können uns auch selbst anrufen oder schreiben.',
@@ -1216,7 +1216,7 @@ const EXTRA = {
 const SPANJE = (() => {
   const nl = {
     T: {
-      open: 'Chat openen', sluit: 'Chat sluiten', titel: 'Uiterst Groen',
+      open: 'Chat openen', sluit: 'Chat sluiten', titel: 'Solar Specialist',
       sub: 'Stel uw vraag. Liever een mens? Dat kan altijd.',
       voet: 'Deze assistent geeft vaste antwoorden op basis van de informatie op deze site. Wilt u liever een mens spreken, dan kan dat altijd.',
       hallo: 'Goedendag. Waar kan ik u mee helpen?',
@@ -1261,7 +1261,7 @@ const SPANJE = (() => {
       vervolg: 'Waar kan ik u mee helpen?',
       graag: 'Graag gedaan. Kan ik u nog ergens mee helpen?',
       doei: 'Tot ziens, en een fijne dag nog.',
-      wie: 'Ik ben de digitale assistent van Uiterst Groen. Ik geef vaste antwoorden op basis van de informatie op de site, en u kunt altijd een mens spreken.',
+      wie: 'Ik ben de digitale assistent van Solar Specialist. Ik geef vaste antwoorden op basis van de informatie op de site, en u kunt altijd een mens spreken.',
       koopQ: {
         woning: 'Is de woning uw eigendom?', zonnepanelen: 'Heeft u al zonnepanelen?', schaduw: 'Is uw dak vrij van schaduw?',
         cv: 'Heeft u nu een gasketel?', oprit: 'Heeft u een eigen oprit of garage?', koelen: 'Wilt u de ruimte ook koelen in de zomer?'
@@ -1294,7 +1294,7 @@ const SPANJE = (() => {
       pastPagina: 'Lees hoe het werkt', adrescheck: '', keuzehulp: '', productPagina: 'Lees over dit product', installLees: 'Over de installatie',
       aantal: 'Hoeveel panelen u nodig heeft, hangt af van hoeveel stroom u verbruikt, van de ruimte op uw dak en van de ligging. De adviseur rekent het met u door bij de opname.',
       rekenhulp: '', hoeWerkt: 'Hoe het werkt',
-      plaatsJa: 'Ja, wij werken onder meer in {p}. Wij werken vanuit Kerkrade, in het zuiden van Nederland.',
+      plaatsJa: 'Ja, wij werken onder meer in {p}.',
       leesDeel: 'Lees dit onderdeel', gesprekKnop: 'Plan een gesprek',
       klacht: 'Vervelend om te horen. Vertel het ons, dan lossen we het samen op.',
       klachtBel: 'U kunt ons ook zelf bellen of mailen.',
@@ -1326,7 +1326,7 @@ const SPANJE = (() => {
   };
   const en = {
     T: {
-      open: 'Open chat', sluit: 'Close chat', titel: 'Uiterst Groen',
+      open: 'Open chat', sluit: 'Close chat', titel: 'Solar Specialist',
       sub: 'Ask your question. Prefer a person? You can always do that.',
       voet: 'This assistant gives fixed answers based on the information on this site. If you prefer, you can always speak to a person.',
       hallo: 'Good day. How can I help you?',
@@ -1371,7 +1371,7 @@ const SPANJE = (() => {
       vervolg: 'How can I help you?',
       graag: 'You are welcome. Can I help you with anything else?',
       doei: 'Goodbye, and have a nice day.',
-      wie: 'I am the digital assistant of Uiterst Groen. I give fixed answers based on the information on the site, and you can always speak to a person.',
+      wie: 'I am the digital assistant of Solar Specialist. I give fixed answers based on the information on the site, and you can always speak to a person.',
       koopQ: {
         woning: 'Is it a home you own?', zonnepanelen: 'Do you already have solar panels?', schaduw: 'Is your roof free of shade?',
         cv: 'Do you currently have a gas boiler?', oprit: 'Do you have your own driveway or garage?', koelen: 'Do you also want to cool the room in summer?'
@@ -1404,7 +1404,7 @@ const SPANJE = (() => {
       pastPagina: 'Read how it works', adrescheck: '', keuzehulp: '', productPagina: 'Read about this product', installLees: 'About the installation',
       aantal: 'How many panels you need depends on how much electricity you use, the space on your roof and its orientation. The adviser works it out with you at the site survey.',
       rekenhulp: '', hoeWerkt: 'How it works',
-      plaatsJa: 'Yes, we work in {p}, among other places. We work from Kerkrade in the south of the Netherlands.',
+      plaatsJa: 'Yes, we work in {p}, among other places.',
       leesDeel: 'Read this section', gesprekKnop: 'Book a meeting',
       klacht: 'That is unpleasant to hear. Tell us, so that we can put it right together.',
       klachtBel: 'You can also call or email us yourself.',

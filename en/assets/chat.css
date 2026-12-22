@@ -1,4 +1,4 @@
-/* Chatvenster van Uiterst Groen. Alleen de variabelen van site.css, alle klassen met chat- ervoor. */
+/* Chatvenster van Solar Specialist. Alleen de variabelen van site.css, alle klassen met chat- ervoor. */
 .chat-wortel{--chat-onder:0px;font-family:var(--ui);color:var(--tekst)}
 @media(max-width:680px){.chat-wortel{--chat-onder:72px}}
 .chat-wortel *,.chat-wortel *::before,.chat-wortel *::after{box-sizing:border-box}
