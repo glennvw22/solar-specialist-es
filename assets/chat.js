@@ -2609,7 +2609,7 @@ const start = () => {
   const land = (window.UG && window.UG.land) || null;
   const X = (land === 'es' && SPANJE[taal] ? SPANJE[taal].T : T[taal]);
   const P = window.P || '';
-  const UG = window.UG || { tel: '+31 6 48 25 42 39', telLink: 'tel:+31648254239', mail: 'info@solar-specialist.es' };
+  const UG = window.UG || { tel: '+31 45 230 1788', telLink: 'tel:+31452301788', mail: 'info@solar-specialist.es' };
   const kalm = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
   const el = (tag, klasse, tekst) => {
