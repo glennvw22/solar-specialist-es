@@ -187,6 +187,66 @@ const T = {
     zelfBellen: '¿Prefiere llamar usted mismo?', belNu: 'Llamar',
     bedankt: 'Gracias. Vincent o Miriam se pondrá en contacto con usted.',
     formKnop: 'Ir a la página de contacto'
+  },
+  de: {
+    open: 'Chat öffnen', sluit: 'Chat schließen', titel: 'Uiterst Groen',
+    sub: 'Stellen Sie Ihre Frage. Lieber mit einer Person sprechen? Das ist jederzeit möglich.',
+    voet: 'Dieser Assistent gibt feste Antworten auf Grundlage der Informationen dieser Website. Wenn Sie möchten, können Sie jederzeit mit einer Person sprechen.',
+    hallo: 'Guten Tag. Wie kann ich Ihnen helfen?',
+    chips: {
+      afspraak: 'Termin vereinbaren', storing: 'Störung melden', mens: 'Mit jemandem sprechen',
+      prijs: 'Was kostet es?', subsidie: 'Gibt es eine Förderung?', duur: 'Wie lange dauert es?', passen: 'Passt das zu meinem Haus?',
+      ja: 'Ja', nee: 'Nein', weet: 'Weiß ich nicht'
+    },
+    label: 'Ihre Frage', plaats: 'Geben Sie Ihre Frage ein', stuur: 'Senden',
+    gevaar: 'Bei Brand oder unmittelbarer Gefahr rufen Sie die 112 an.',
+    afspraak: 'In Spanien haben wir keinen Ausstellungsraum. Das Beratungsgespräch und der Vor-Ort-Termin finden bei Ihnen zu Hause statt, nach vorheriger Terminvereinbarung.',
+    afspraakKnop: 'Termin vereinbaren',
+    schouw: 'Bei einem Vor-Ort-Termin kommt Serge zu Ihnen nach Hause und sieht sich Ihr Dach, den Zählerkasten und den Platz für die Anlage an.',
+    schouwKnop: 'Zeitpunkt wählen',
+    verkoop: 'In einem Verkaufsgespräch bespricht Vincent bei Ihnen zu Hause mit Ihnen, was am besten zu Ihrem Zuhause passt.',
+    verkoopKnop: 'Gespräch planen',
+    storing: 'Sie können eine Störung melden, ohne sich anzumelden. Auf der Störungsseite beschreiben Sie, was Sie beobachten. Kennen Sie den Fehlercode? Dann können Sie ihn vorher nachschlagen.',
+    storingKnop: 'Störung melden', codesKnop: 'Fehlercodes ansehen',
+    storingVraag: 'Das tut mir leid. Um welches Gerät geht es?',
+    storingBij: {
+      zonnepanelen: 'Störung an meinen Solarmodulen', thuisbatterij: 'Störung an meinem Batteriespeicher',
+      warmtepomp: 'Störung an meiner Wärmepumpe', airco: 'Störung an meiner Klimaanlage', laadpaal: 'Störung an meiner Ladestation'
+    },
+    codeZin: 'Das sieht nach dem Fehlercode {t} aus.', codeLees: 'Erklärung lesen',
+    codeOnbekend: 'Diesen Fehlercode finde ich nicht. Auf der Störungsseite können Sie den Code und Ihre Beobachtung angeben.',
+    codeMerk: 'Dieser Code kommt bei mehr als einer Marke vor. Von welcher Marke ist Ihr Gerät?',
+    prijs: 'Wir nennen im Internet keine Preise, weil jedes Zuhause anders ist. Nach einem Beratungsgespräch erhalten Sie einen schriftlichen Vorschlag.',
+    prijsGeen: 'Auf unserer Website gibt es keine Preise, weil sie von Haus zu Haus unterschiedlich sind.',
+    prijsKnop: 'Unverbindliches Gespräch planen',
+    leesMeer: 'Mehr lesen',
+    paginaGeen: 'Darauf habe ich keine kurze Antwort. Mehr dazu lesen Sie auf der Seite „{t}“.', paginaKnop: 'Seite lesen',
+    probleemZin: 'Das sieht nach dem Problem „{t}“ aus.',
+    aanbodMeer: 'Ja, wir installieren {l}.', aanbodEn: ' und ',
+    aanbodNoun: { zonnepanelen: 'Solarmodule', thuisbatterij: 'Batteriespeicher', warmtepomp: 'Wärmepumpen', airco: 'Klimaanlagen', laadpaal: 'Ladestationen' },
+    aanbodNee: 'Das machen wir nicht. Wir installieren Solarmodule, Batteriespeicher, Wärmepumpen, Klimaanlagen und Ladestationen.',
+    groetAntw: 'Hallo! Stellen Sie gern Ihre Frage zu Solarmodulen, einem Batteriespeicher, einer Wärmepumpe, einer Klimaanlage oder einer Ladestation.',
+    groetNogmaals: 'Ich bin noch da. Was möchten Sie wissen?',
+    bedoel: 'Meinen Sie eine dieser Fragen?',
+    onbekend: 'Dabei kann ich Ihnen in diesem Chat nicht weiterhelfen. Soll ich fragen, ob Vincent oder Miriam Sie zurückrufen kann?',
+    jaBel: 'Ja, bitte zurückrufen', belZelf: 'Ich rufe selbst an',
+    neeBel: 'Gut. Haben Sie eine andere Frage? Sie können uns auch jederzeit selbst anrufen.',
+    vervolg: 'Wie kann ich Ihnen helfen?',
+    graag: 'Gern geschehen. Kann ich Ihnen noch bei etwas helfen?',
+    doei: 'Auf Wiedersehen, und noch einen schönen Tag.',
+    wie: 'Ich bin der digitale Assistent von Uiterst Groen. Ich gebe feste Antworten auf Grundlage der Informationen der Website, und Sie können jederzeit mit einer Person sprechen.',
+    koopQ: {
+      woning: 'Ist es eine Immobilie in Ihrem Eigentum?', zonnepanelen: 'Haben Sie bereits Solarmodule?', schaduw: 'Ist Ihr Dach frei von Schatten?',
+      cv: 'Haben Sie derzeit einen Gaskessel?', oprit: 'Haben Sie eine eigene Einfahrt oder Garage?', koelen: 'Möchten Sie den Raum im Sommer auch kühlen?'
+    },
+    dank: 'Danke.',
+    koopAfspraak: 'Möchten Sie, dass Serge zu Ihnen nach Hause kommt, um es sich anzusehen, oder möchten Sie zuerst mit Vincent sprechen? Beides ist unverbindlich.',
+    knopSchouw: 'Vor-Ort-Termin mit Serge', knopVerkoop: 'Gespräch mit Vincent',
+    mensIntro: 'Sie können uns schreiben oder Ihre Daten auf der Kontaktseite hinterlassen. Dann können sich Vincent oder Miriam mit Ihnen in Verbindung setzen.',
+    naam: 'Name', contact: 'Telefon oder E-Mail', vraag: 'Ihre Frage', verstuurForm: 'Senden',
+    zelfBellen: 'Lieber selbst anrufen?', belNu: 'Anrufen',
+    bedankt: 'Danke. Vincent oder Miriam setzt sich mit Ihnen in Verbindung.',
+    formKnop: 'Zur Kontaktseite'
   }
 };
 
@@ -196,10 +256,12 @@ const T = {
 const KW = {
   gevaar: ['rook$', 'rookt', 'rookontwikkeling', 'brandlucht', 'brandgeur', 'brand$', 'vonk', 'gaslucht', 'ruikt naar gas', 'ruik gas', 'gas ruik', 'ruikt verbrand', 'ruik verbrand', 'verbrande lucht', 'schroeilucht', 'gaslek',
     'smoke', 'smoking', 'sparks', 'spark$', 'fire$', 'burning smell', 'smell of gas', 'smell gas', 'smells of gas', 'smell burning', 'smells burning', 'smell of burning', 'smells of burning', 'burnt smell', 'gas leak',
-    'humo', 'chispa', 'fuego', 'incendio', 'olor a gas', 'olor a quemado', 'huelo a gas', 'huelo gas', 'huele a gas', 'huele a quemado', 'huelo a quemado', 'fuga de gas'],
+    'humo', 'chispa', 'fuego', 'incendio', 'olor a gas', 'olor a quemado', 'huelo a gas', 'huelo gas', 'huele a gas', 'huele a quemado', 'huelo a quemado', 'fuga de gas',
+    'rauch$', 'raucht', 'qualm$', 'qualmt', 'rauchentwicklung', 'rauchgeruch', 'brandgeruch', 'brenzlig', 'brandgefahr', 'es brennt', 'kabelbrand', 'schmor', 'verbrannt', 'angebrannt', 'kokelt', 'glimmt', 'gasgeruch', 'gas geruch', 'rieche gas', 'riecht nach gas', 'nach gas$', 'gasleck', 'gas leck', 'funke$', 'funken$', 'funkenflug', 'feuer', 'flamme$', 'flammen$'],
   mens: ['mens$', 'medewerker', 'iemand spreken', 'iemand te spreken', 'bellen', 'terugbel', 'bel mij', 'bel me', 'neem contact', 'contact opnemen', 'contact met jullie', 'contact met u',
     'human', 'person$', 'someone', 'speak to', 'talk to', 'call me', 'call back', 'callback', 'phone', 'get in touch', 'contact us',
-    'persona$', 'alguien', 'hablar', 'llamar', 'llamada', 'llamen', 'ponerse en contacto', 'contactar'],
+    'persona$', 'alguien', 'hablar', 'llamar', 'llamada', 'llamen', 'ponerse en contacto', 'contactar',
+    'mensch$', 'menschen$', 'mitarbeiter', 'jemandem', 'ansprechpartner', 'mit einer person', 'sprechen$', 'sprechen sie mit', 'ruckruf', 'rueckruf', 'zuruckruf', 'ruf mich', 'ruft mich', 'rufen sie mich', 'rufen sie uns', 'ruf uns', 'rufen sie an', 'anruf', 'telefon$', 'telefonieren', 'kontakt aufnehmen', 'nehmen sie kontakt', 'kontakt mit mir', 'kontaktieren', 'melden sie sich', 'melde mich'],
   storing: ['storing', 'foutcode', 'foutmelding', 'error', 'werkt niet', 'werken niet', 'kapot', 'stuk$', 'defect', 'doet het niet',
     'koelt niet', 'koelen niet', 'verwarmt niet', 'warmt niet', 'geeft geen warmte', 'geen warmte', 'laadt niet', 'laden niet', 'lekt', 'lekken', 'lekkage',
     'valt uit', 'vallen uit', 'uitgevallen', 'start niet', 'gaat niet aan', 'blijft stuk', 'doet niks', 'piept', 'piep$', 'pieptoon', 'knippert', 'knipperen', 'alarm$',
@@ -208,19 +270,26 @@ const KW = {
     'not cooling', 'not cool', 'does not cool', 'doesn t cool', 'not heating', 'not heat', 'does not heat', 'doesn t heat', 'not warm', 'not charging', 'not charge',
     'does not charge', 'doesn t charge', 'leaking', 'leaks', 'stopped working', 'won t start', 'won t work', 'tripping', 'no heat', 'not starting', 'keeps stopping',
     'averia', 'fallo', 'no funciona', 'roto', 'rota', 'estropeado', 'estropeada', 'mensaje de error', 'codigo de error',
-    'no enfria', 'no calienta', 'no carga', 'no se carga', 'pierde agua', 'gotea', 'se apaga', 'no arranca', 'no se enciende', 'se ha parado'],
+    'no enfria', 'no calienta', 'no carga', 'no se carga', 'pierde agua', 'gotea', 'se apaga', 'no arranca', 'no se enciende', 'se ha parado',
+    'storung', 'fehler', 'fehlercode', 'fehlermeldung', 'fehlernummer', 'fehlfunktion', 'defekt', 'kaputt', 'funktioniert nicht', 'funktionieren nicht', 'funktioniert nicht mehr', 'lauft nicht', 'laeuft nicht', 'geht nicht mehr', 'geht nicht an', 'springt nicht an', 'startet nicht', 'reagiert nicht', 'arbeitet nicht', 'tut nichts',
+    'schaltet sich ab', 'schaltet sich aus', 'schaltet ab', 'schaltet aus', 'fallt aus', 'faellt aus', 'ausgefallen', 'ausfall', 'kuhlt nicht', 'kuehlt nicht', 'kuhlen nicht', 'heizt nicht', 'heizen nicht', 'wird nicht warm', 'wird nicht kalt', 'keine warme', 'keine kuhlung', 'keine kuehlung', 'ladt nicht', 'laedt nicht', 'laden nicht', 'wird nicht geladen', 'tropft', 'leckt', 'undicht', 'verliert wasser',
+    'piept', 'piepst', 'piepen', 'piepton', 'blinkt', 'blinken', 'leuchtet rot', 'rote led', 'problem mit', 'probleme mit', 'problemen mit'],
   prijs: ['prijs', 'prijzen', 'kosten', 'kost$', 'kost ', 'wat kost', 'tarief', 'duur$',
     'price', 'prices', 'pricing', 'cost', 'how much does', 'how much is', 'how much will', 'how much do',
-    'precio', 'cuesta', 'cuestan', 'cuanto cuesta', 'cuanto cuestan', 'cuanto vale', 'cuanto sale', 'coste'],
+    'precio', 'cuesta', 'cuestan', 'cuanto cuesta', 'cuanto cuestan', 'cuanto vale', 'cuanto sale', 'coste',
+    'preis', 'kostet', 'kostenpunkt', 'wie teuer', 'teuer', 'tarif$', 'tarife$'],
   schouw: ['schouw', 'serge', 'opname', 'bij mij thuis', 'thuis kijken', 'thuis komen kijken',
     'serge', 'site survey', 'survey', 'home visit', 'look at my roof', 'inspection',
-    'serge', 'visita tecnica', 'inspeccion', 'visita a domicilio', 'ver mi tejado'],
+    'serge', 'visita tecnica', 'inspeccion', 'visita a domicilio', 'ver mi tejado',
+    'vor ort termin', 'vorort termin', 'ortstermin', 'vor ort besichtigung', 'vor ort besuch', 'hausbesuch', 'besichtig', 'begutachtung', 'begutachten', 'aufmass', 'vermessung', 'ausmessen', 'dach ansehen', 'dach anschauen', 'dach prufen', 'dach begutachten', 'bei mir zu hause', 'bei mir zuhause', 'bei mir daheim', 'zu mir nach hause', 'zu mir kommen', 'nach hause kommen', 'dachbesichtigung'],
   verkoop: ['verkoop', 'advies', 'offerte', 'gesprek', 'vincent',
     'sales', 'advice', 'quote', 'quotation', 'proposal', 'meeting', 'conversation', 'vincent',
-    'venta', 'asesoramiento', 'asesoria', 'presupuesto', 'oferta', 'reunion', 'conversacion', 'vincent'],
+    'venta', 'asesoramiento', 'asesoria', 'presupuesto', 'oferta', 'reunion', 'conversacion', 'vincent',
+    'verkauf', 'beratung', 'beraten', 'berater', 'angebot', 'offerte', 'vorschlag', 'gesprach', 'besprechung', 'besprechen'],
   afspraak: ['afspraak', 'afspraken', 'langskomen', 'showroom', 'bezoek', 'openingstijd', 'open$', 'geopend', 'binnenlopen', 'binnenstappen', 'zomaar langs', 'adres', 'locatie', 'waar zitten jullie', 'waar zijn jullie', 'waar vind ik jullie', 'route',
     'appointment', 'visit', 'opening hours', 'opening times', 'drop in', 'come by', 'walk in', 'walk into', 'drop by', 'address', 'location', 'where are you', 'where is the showroom', 'directions',
-    'cita', 'visita', 'horario', 'abierto', 'sala de exposicion', 'exposicion', 'sin cita', 'pasar por', 'direccion', 'ubicacion', 'donde estan', 'donde esta la sala']
+    'cita', 'visita', 'horario', 'abierto', 'sala de exposicion', 'exposicion', 'sin cita', 'pasar por', 'direccion', 'ubicacion', 'donde estan', 'donde esta la sala',
+    'termin$', 'termine$', 'terminen$', 'terminvereinbarung', 'terminanfrage', 'verabredung', 'verabreden', 'vorbeikommen', 'vorbeischauen', 'vorbei kommen', 'besuchen', 'besuch$', 'besuche$', 'ausstellungsraum', 'ausstellung', 'schauraum', 'offnungszeiten', 'geoffnet', 'offen$', 'ohne termin', 'spontan', 'hereinschauen', 'reinschauen', 'reinkommen', 'hereinkommen', 'adresse', 'anschrift', 'standort', 'wo finde ich sie', 'wo sind sie', 'wo seid ihr', 'wo befinden sie', 'wo sitzen sie', 'anfahrt', 'wegbeschreibung', 'wie komme ich zu ihnen']
 };
 /* Volgorde: een mens, dan storing, prijs, schouw, verkoop, afspraak. Veiligheid (gevaar) gaat altijd voor. */
 const VOLGORDE = ['mens', 'storing', 'prijs', 'schouw', 'verkoop', 'afspraak'];
@@ -408,6 +477,66 @@ const DATA = {
     ],
     conj: ['porque'],
     prijsMerkers: ['precio', 'precios', 'coste', 'costes', 'cuesta']
+  },
+  de: {
+    stop: ('der die das den dem des ein eine einen einem einer eines und oder aber ist sind war waren sein bin bist seid ich du er sie es wir ihr mein meine meinen meinem meiner meines dein ihre ihren ihrem ihrer ihres ihr ihn ihm ihnen unser unsere unseren uns euch mich mir dich dir sich ' +
+      'nicht kein keine keinen keinem keiner auch noch schon nur sehr mehr wie was wer wo wann warum wieso weshalb welche welcher welches welchen welchem wieviel viel viele kann kannst konnen konnte konnten konnt mochte mochten mochtest moechte will wollen willst soll sollen sollte sollten muss mussen musste darf durfen ' +
+      'hat haben habe hatte hatten wird werden wurde wurden gibt geben gebe zu zum zur von vom vor mit bei nach aus auf an am im in um fur fuer uber ueber unter durch gegen ohne bis als wenn dann denn weil dass da hier dort so ja nein bitte danke etwas alles allen dies diese dieser dieses diesem diesen ' +
+      'jetzt immer oft manchmal eigentlich vielleicht gerne gern doch mal eben also ob zum erklaren erklarung wissen information informationen infos info frage fragen s t ne').split(' '),
+    onderwerp: {
+      zonnepanelen: { w: ['solarmodul', 'solarmodule', 'solarmodulen', 'solarpanel', 'solarpanels', 'solarpaneele', 'solaranlage', 'solaranlagen', 'photovoltaikanlage', 'photovoltaikanlagen', 'fotovoltaikanlage', 'pvanlage', 'pv', 'solarzelle', 'solarzellen', 'solarstrom', 'sonnenstrom', 'sonnenenergie', 'solarenergie', 'modul', 'module', 'modulen', 'panel', 'panels', 'paneele', 'photovoltaik', 'fotovoltaik'], z: ['wechselrichter', 'inverter'], f: ['solar modul', 'solar panel', 'solar anlage', 'solar energie', 'solar strom', 'photovoltaik', 'fotovoltaik', 'photovoltaic', 'solaranlage', 'solarmodul', 'solarpanel', 'solarzelle', 'solarstrom', 'solarenergie', 'sonnenenergie', 'sonnenstrom'] },
+      thuisbatterij: { w: ['batterie', 'batterien', 'akku', 'akkus', 'speicher', 'stromspeicher', 'batteriespeicher', 'heimspeicher', 'energiespeicher', 'heimbatterie', 'hausbatterie', 'solarspeicher', 'speichersystem', 'akkuspeicher', 'hausspeicher', 'heimakku'], f: ['batteriespeicher', 'stromspeicher', 'heimspeicher', 'energiespeicher', 'hausbatterie', 'heimbatterie', 'solarspeicher', 'speichersystem', 'hausspeicher', 'batterie'] },
+      warmtepomp: { w: ['warmepumpe', 'warmepumpen', 'waermepumpe', 'waermepumpen', 'wp', 'luftwarmepumpe', 'luftwarmepumpen', 'luftwasserwarmepumpe', 'erdwarmepumpe', 'heizungswarmepumpe', 'aerotermia', 'aerothermie'], s: ['hybrid', 'hybride', 'hybridwarmepumpe', 'hybridwaermepumpe', 'hybridheizung'], f: ['warmepumpe', 'waermepumpe', 'warmepump', 'luftwarmepump', 'luftwasser', 'luft wasser', 'aerotermia', 'aerothermie', 'vollelektrisch', 'voll elektrisch', 'all electric'] },
+      airco: { w: ['klimaanlage', 'klimaanlagen', 'klima', 'klimagerat', 'klimageraet', 'klimagerate', 'splitgerat', 'splitgeraet', 'split', 'multisplit', 'klimatisierung', 'aircon', 'airco', 'klimasplitgerat'], f: ['klimaanlage', 'klimagerat', 'klimageraet', 'klima anlage', 'split gerat', 'split geraet', 'splitgerat', 'splitgeraet', 'klimatisierung', 'air condition', 'aircondition'] },
+      laadpaal: { w: ['wallbox', 'wallboxen', 'ladestation', 'ladestationen', 'ladesaule', 'ladesaulen', 'ladepunkt', 'ladepunkte', 'ladegerat', 'ladekabel', 'elektroauto', 'elektroautos', 'eauto', 'eautos', 'tesla', 'ladestelle', 'autoladestation', 'ev', 'evs', 'emobilitat', 'heimladestation', 'elektrofahrzeug', 'elektrofahrzeuge'], f: ['ladestation', 'ladesaule', 'ladepunkt', 'wallbox', 'elektroauto', 'elektro auto', 'elektrisches auto', 'elektrischen auto', 'auto laden', 'auto aufladen', 'fahrzeug laden', 'elektrofahrzeug', 'elektrisches fahrzeug', 'elektrisch fahren', 'ev charg'] }
+    },
+    syn: [
+      [['zuschuss', 'zuschusse', 'forderung', 'forderungen', 'forderprogramm', 'forderprogramme', 'subvention', 'subventionen', 'beihilfe', 'anreiz', 'anreize', 'unterstutzung'], ['forderung'], true],
+      [['wie laut', 'zu laut', 'sehr laut', 'ist laut', 'sind laut', 'lautstarke', 'larm', 'larmbelastigung', 'brummt', 'summt', 'gerausche', 'flusterleise'], ['gerausch'], true],
+      [['erlaubnis', 'erlaubt', 'bewilligung', 'baugenehmigung', 'zulassung', 'lizenz'], ['genehmigung'], false],
+      [['stromausfall', 'blackout', 'black out', 'netzausfall', 'stromunterbrechung', 'stromabschaltung'], ['stromausfall', 'notstrom'], false],
+      [['anmelden', 'anmeldung', 'anmeldepflicht', 'registrieren', 'registrierung'], ['anmelden', 'registrieren'], false],
+      [['fur mich', 'bei mir', 'in meinem fall', 'meine situation', 'meiner situation'], ['geeignet', 'haus'], true],
+      [['lebensdauer', 'nutzungsdauer', 'haltbarkeit', 'wie lange halt', 'wie lange halten'], ['lebensdauer', 'nutzungsdauer'], false],
+      [['wartung', 'service', 'inspektion', 'servicevertrag', 'instandhaltung'], ['wartung'], false]
+    ],
+    koop: ['ich mochte', 'ich moechte', 'ich will', 'ich wurde gern', 'ich wurde gerne', 'ich hatte gern', 'ich hatte gerne', 'ich brauche', 'ich benotige', 'ich suche', 'ich interessiere mich', 'interesse an', 'interessiert an', 'ich bin interessiert', 'ich uberlege', 'ich denke uber', 'ich plane', 'wir mochten', 'wir wollen', 'wir brauchen', 'wir suchen', 'wir interessieren uns', 'wir uberlegen', 'wir hatten gern', 'wir hatten gerne', 'kaufen', 'installieren lassen', 'einbauen lassen'],
+    koopNiet: ['wissen', 'erklaren', 'erklarung', 'frage', 'fragen', 'verstehen'],
+    groet: ['hallo', 'hallo zusammen', 'hallo ihr', 'guten morgen', 'guten tag', 'guten abend', 'guten mittag', 'moin', 'moin moin', 'servus', 'gruss gott', 'grus gott', 'hi', 'hey', 'hej', 'gruss', 'grusse', 'liebes team', 'sehr geehrte damen und herren'],
+    groetVul: ['zusammen', 'allerseits', 'team', 'uiterst', 'groen', 'liebes', 'liebe', 'sehr', 'geehrte', 'damen', 'und', 'herren', 'da', 'ihr', 'alle', 'ihnen', 'euch', 'solar', 'specialist', 'dort'],
+    dank: ['danke', 'danke schon', 'vielen dank', 'besten dank', 'herzlichen dank', 'dankeschon', 'danke sehr', 'dank', 'thx', 'vielen lieben dank', 'danke dir', 'danke ihnen'],
+    dankVul: ['sehr', 'vielen', 'viel', 'herzlichen', 'besten', 'schon', 'fur', 'ihre', 'ihr', 'hilfe', 'antwort', 'auskunft', 'information', 'info', 'perfekt', 'super', 'toll', 'prima', 'gut', 'okay', 'ok', 'alles', 'klar', 'verstanden', 'freundlich', 'nett', 'und', 'das', 'war', 'es', 'mir', 'uns', 'helfen', 'geholfen', 'hat', 'dann', 'bis', 'bald', 'dir', 'ihnen', 'euch', 'dank', 'danke', 'dankeschon', 'thx', 'lieben', 'hilfreich', 'wunderbar', 'ausgezeichnet', 'die', 'der', 'eine', 'einen'],
+    doei: ['auf wiedersehen', 'wiedersehen', 'tschuss', 'tschus', 'ciao', 'bis bald', 'bis spater', 'bis dann', 'bis zum nachsten mal', 'einen schonen tag', 'schonen tag noch', 'schonen abend', 'schones wochenende', 'das war alles', 'das war es', 'das ware alles', 'mehr brauche ich nicht'],
+    wie: ['wer bist du', 'wer sind sie', 'wer bist', 'was bist du', 'was sind sie', 'bist du ein roboter', 'sind sie ein roboter', 'bist du ein bot', 'sind sie ein bot', 'sind sie ein mensch', 'bist du ein mensch', 'spreche ich mit einem menschen', 'spreche ich mit einem roboter', 'spreche ich mit einer maschine', 'rede ich mit einem menschen', 'rede ich mit einem roboter', 'was kannst du', 'was konnen sie', 'wobei konnen sie mir helfen', 'wobei kannst du mir helfen', 'mit wem spreche ich', 'sind sie echt'],
+    ja: ['ja', 'jawohl', 'gerne', 'gern', 'klar', 'selbstverstandlich', 'naturlich', 'genau', 'richtig', 'stimmt', 'in ordnung', 'einverstanden', 'okay', 'ok', 'bitte', 'sicher', 'auf jeden fall', 'gut', 'sehr gerne', 'ja bitte', 'ja gerne'],
+    jaZwak: ['ok', 'okay', 'gut', 'klar'],
+    nee: ['nein', 'nee', 'nope', 'nicht', 'lieber nicht', 'noch nicht', 'noch keine', 'noch keinen', 'nein danke', 'eher nicht', 'nicht jetzt', 'nicht wirklich', 'keine', 'kein', 'keinen', 'leider nicht', 'leider nein', 'nichts', 'bisher nicht', 'bisher keine'],
+    weet: ['weiss nicht', 'ich weiss nicht', 'weiss ich nicht', 'weis nicht', 'ich weiss es nicht', 'weiss es nicht', 'keine ahnung', 'nicht sicher', 'ich bin nicht sicher', 'bin mir nicht sicher', 'ich bin mir nicht sicher', 'vielleicht', 'unsicher'],
+    codeWoord: ['fehler', 'fehlercode', 'fehlermeldung', 'fehlernummer', 'code', 'error', 'display', 'anzeige', 'meldung', 'storungscode', 'statuscode', 'alarmcode'],
+    intro: ['funktioniert', 'funktionieren', 'funktion', 'funktionsweise', 'bedeutet', 'heisst', 'arbeitet'],
+    verwijs: ['es', 'das', 'dies', 'dieses', 'diese', 'dieser', 'auch', 'dort', 'damit', 'dafur', 'dabei', 'davon', 'dazu', 'daruber', 'ihn'],
+    deict: ['das', 'es', 'dies', 'dieses', 'diese', 'dort', 'damit', 'dafur', 'dabei', 'davon', 'dazu', 'daruber'],
+    watIs: ['was ist', 'was sind', 'was bedeutet', 'was macht', 'was heisst', 'wie funktioniert', 'wie funktionieren', 'wie arbeitet'],
+    probleemAlg: ['funktioniert', 'funktionieren', 'kaputt', 'defekt', 'storung', 'storungen', 'fehler', 'fehlermeldung', 'problem', 'probleme', 'nichts', 'gut', 'plotzlich', 'mehr', 'richtig'],
+    aanbod: {
+      V: ['installieren', 'installiert', 'einbauen', 'baut', 'bauen', 'verkaufen', 'verkauft', 'anbieten', 'bieten', 'bietet', 'liefern', 'liefert', 'montieren', 'montiert', 'anschliessen', 'verlegen', 'anbringen', 'setzen'],
+      Z: ['machen', 'macht', 'haben', 'hat', 'fuhren', 'fuhrt', 'handhaben'],
+      M: ['konnen', 'konnt', 'konnten', 'wurden', 'werden'],
+      INF: ['installieren', 'einbauen', 'verkaufen', 'anbieten', 'liefern', 'montieren', 'anschliessen', 'verlegen', 'anbringen', 'bauen', 'machen'],
+      P: ['sie', 'ihr', 'du'],
+      ook: ['auch', 'ebenfalls'],
+      vul: ['und', 'auch', 'aber', 'also', 'ebenfalls', 'sie', 'dann', 'denn']
+    },
+    thema: [
+      ['installatie', ['installation', 'installieren', 'installiert', 'einbau', 'montage', 'montieren', 'dauert', 'dauer', 'aufbau', 'anbringen', 'anbringung']],
+      ['past-het-bij-mijn-huis', ['geeignet', 'passt', 'passen', 'eignet', 'dach', 'dacher', 'haus', 'wohnung', 'platz', 'raum', 'grosse', 'anzahl', 'genug', 'ausreichend', 'flach', 'flachdach', 'schrag', 'schatten', 'verschattung']],
+      ['soorten', ['arten', 'art', 'typ', 'typen', 'welche', 'marke', 'marken', 'modell', 'modelle', 'unterschied', 'unterschiede', 'auswahl', 'hersteller']],
+      ['subsidie-en-regels', ['forderung', 'forderungen', 'zuschuss', 'regeln', 'regel', 'genehmigung', 'erlaubnis', 'mwst', 'umsatzsteuer', 'bedingungen', 'pflicht', 'verpflichtend', 'vorschriften', 'vorschrift', 'gesetz']],
+      ['onderhoud-en-storingen', ['wartung', 'reinigen', 'reinigung', 'putzen', 'sauber', 'schmutzig', 'verschmutzt', 'kontrolle', 'inspektion', 'service']],
+      ['hoe-het-werkt', ['funktioniert', 'funktionsweise', 'funktion', 'arbeitet']]
+    ],
+    conj: ['weil', 'denn'],
+    prijsMerkers: ['preis', 'preise', 'kosten', 'kostet']
   }
 };
 Object.values(DATA).forEach(d => { d.stop = new Set(d.stop); });
@@ -419,7 +548,7 @@ const KOOPVRAGEN = {
 };
 
 /* ---------- logica (zonder DOM, zodat je haar los kunt testen) ---------- */
-const norm = s => String(s == null ? '' : s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const norm = s => String(s == null ? '' : s).toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 /* norm, met uitdrukkingen voor aantallen fasen gelijkgetrokken ("drie fasen", "3-fase", "three phase" worden "3 fase"). */
 const uniform = s => norm(s)
   .replace(/\b(?:drie|three|tres) ?(?:fases?|fasen|phases?)\b/g, '3 fase')
@@ -721,10 +850,82 @@ const SLIM = {
     werk: ['trabaj', 'vien', 'instal', 'zona', 'region', 'cubr', 'atien', 'cerca', 'llegan', 'operan', 'area', 'servicio en', 'estan en'],
     plaatsen: ['heerlen', 'brunssum', 'landgraaf', 'sittard', 'maastricht', 'kerkrade', 'geleen', 'roermond', 'venlo', 'weert', 'limburgo', 'brabante', 'belgica', 'alemania', 'eindhoven', 'amsterdam', 'rotterdam', 'utrecht', 'paises bajos', 'holanda', 'madrid', 'barcelona', 'valencia', 'sevilla', 'malaga', 'alicante', 'murcia', 'marbella', 'benidorm', 'torrevieja', 'mallorca', 'palma', 'ibiza', 'canarias', 'tenerife', 'zaragoza', 'bilbao', 'granada', 'cadiz', 'girona', 'tarragona', 'almeria', 'costa del sol', 'costa blanca', 'costa brava', 'andalucia', 'cataluna', 'galicia', 'valladolid', 'cordoba', 'vigo', 'gran canaria', 'menorca', 'elche', 'estepona', 'fuengirola', 'javea', 'denia', 'calpe', 'paris', 'francia', 'portugal', 'londres', 'mexico', 'argentina', 'colombia'],
     offtopic: ['pizza', 'capital', 'tiempo manana', 'el clima hoy', 'futbol', 'receta', 'bitcoin', 'acciones', 'chiste', 'pelicula', 'restaurante', 'politica', 'presidente', 'cancion', 'horoscopo', 'francia', 'loteria', 'netflix', 'deberes', 'matematicas', 'peluqueria', 'perro', 'gato', 'que hora es', 'hotel']
+  },
+  de: {
+    stop: ['machen', 'macht', 'mache', 'auch', 'konnen', 'kann', 'passiert', 'geschieht', 'gibt', 'geben', 'wissen', 'selbst', 'ebenfalls', 'zusatzlich', 'ausserdem', 'man', 'bekomme', 'bekommen', 'kriege', 'bieten', 'bietet', 'anbieten', 'kommt', 'gehen', 'geht', 'leute'],
+    groepen: [
+      ['stromausfall', 'stromausfalle', 'blackout', 'netzausfall', 'notstrom', 'ersatzstrom', 'notstromfunktion', 'inselbetrieb', 'stromunterbrechung', 'stromsperre'],
+      ['lohnt', 'lohnen', 'rentiert', 'rentabel', 'rentabilitat', 'amortisation', 'amortisiert', 'amortisieren', 'wirtschaftlich', 'sinnvoll', 'lohnenswert', 'lohnend'],
+      ['gerausch', 'gerausche', 'larm', 'lautstarke', 'laut', 'leise', 'flusterleise', 'brummen', 'brummt', 'summt', 'dezibel', 'horbar', 'lautlos', 'schallpegel'],
+      ['garantie', 'garantien', 'gewahrleistung', 'garantiert', 'garantieren', 'herstellergarantie'],
+      ['wartung', 'wartungsvertrag', 'service', 'inspektion', 'reinigung', 'reinigen', 'instandhaltung', 'kontrolle', 'pflege', 'wartungsarbeiten', 'servicevertrag', 'wartungsintervall'],
+      ['dauer', 'dauert', 'dauern', 'lieferzeit', 'zeitraum', 'tage', 'wochen', 'zeitplan', 'frist', 'wartezeit', 'zeit', 'lange'],
+      ['forderung', 'forderungen', 'zuschuss', 'zuschusse', 'subvention', 'subventionen', 'forderprogramm', 'beihilfe', 'anreiz', 'anreize', 'bonus', 'steuerabzug', 'unterstutzung'],
+      ['installieren', 'installation', 'installiert', 'einbauen', 'einbau', 'montage', 'montieren', 'montiert', 'anbringen', 'anschliessen', 'anschluss', 'aufbau', 'aufstellen', 'verlegen'],
+      ['haus', 'hauser', 'wohnung', 'wohnhaus', 'immobilie', 'eigenheim', 'zuhause', 'objekt'],
+      ['eigentumergemeinschaft', 'gemeinschaft', 'nachbarn', 'eigentumer', 'vermieter', 'mieter', 'miete', 'mieten', 'mehrfamilienhaus', 'wohnblock', 'mehrparteienhaus', 'hausverwaltung'],
+      ['marke', 'marken', 'hersteller', 'lieferant', 'modell', 'modelle'],
+      ['schlafzimmer', 'zimmer', 'raum', 'raume', 'wohnzimmer', 'buro', 'dachboden', 'garage', 'keller', 'platz'],
+      ['verbrauch', 'stromverbrauch', 'kwh', 'energieverbrauch', 'bedarf', 'strombedarf'],
+      ['ertrag', 'ertrage', 'produktion', 'erzeugung', 'erzeugen', 'stromerzeugung', 'wirkungsgrad', 'effizienz', 'produzieren', 'produziert'],
+      ['leistung', 'kapazitat', 'kwp', 'kilowatt', 'grosse', 'dimensionierung', 'dimensionieren', 'watt', 'nennleistung'],
+      ['kombinieren', 'kombination', 'zusammen', 'gemeinsam', 'beides', 'kombiniert', 'verbinden'],
+      ['schatten', 'verschattung', 'beschattung', 'baume', 'baum', 'verschattet'],
+      ['flach', 'flachdach', 'schrag', 'schragdach', 'geneigt', 'dach', 'dacher', 'satteldach'],
+      ['zahlung', 'bezahlen', 'zahlen', 'finanzierung', 'finanzieren', 'kredit', 'darlehen', 'raten', 'ratenzahlung', 'abzahlen'],
+      ['storung', 'defekt', 'kaputt', 'problem', 'fehler', 'ausfall', 'schaden']
+    ],
+    sleutel: {
+      duur: ['wie lange dauert', 'wie lange dauern', 'wie viele tage', 'wie viele wochen', 'wie viel zeit', 'dauer der installation', 'lieferzeit', 'wartezeit', 'bearbeitungszeit', 'wann fertig', 'wann ist es fertig', 'wann sind sie fertig', 'wie schnell konnen', 'wie schnell kann', 'wie schnell ist', 'wann konnen sie anfangen', 'wann konnen sie beginnen', 'wann konnen sie starten', 'wie lange muss man warten', 'zeitrahmen', 'zeitplan', 'wann wird es fertig', 'wie lange braucht', 'wie lange brauchen'],
+      garantie: ['garantie', 'garantien', 'gewahrleistung', 'garantieren', 'garantiert'],
+      onderhoud: ['wartung', 'wartungsvertrag', 'servicevertrag', 'jahrliche wartung', 'inspektion', 'instandhaltung'],
+      merken: ['marke', 'marken', 'hersteller', 'lieferant', 'welcher wechselrichter', 'welches modell', 'welche modelle', 'deye', 'goodwe', 'solaredge', 'ecoflow', 'bliq'],
+      contact: ['telefonnummer', 'telefon nummer', 'rufnummer', 'mailadresse', 'mail adresse', 'e mail adresse', 'emailadresse', 'email', 'e mail', 'mail$', 'per mail', 'kontaktdaten', 'kontaktangaben', 'kontaktinformationen', 'erreichbar', 'erreichbarkeit', 'wie erreiche ich', 'wie kann ich sie erreichen', 'wie kann ich sie kontaktieren', 'wie kontaktiere ich', 'ihre nummer', 'ihre telefonnummer', 'ihre mailadresse'],
+      werkgebied: ['einsatzgebiet', 'arbeitsgebiet', 'servicegebiet', 'wo arbeiten sie', 'wo sind sie tatig', 'in welchen stadten', 'in welchen orten', 'in welchen regionen', 'in welchen gebieten', 'welche regionen', 'welche stadte', 'welche gebiete', 'welche orte', 'wo operieren sie', 'wo sind sie aktiv', 'in welcher region', 'wo installieren sie', 'in welchen gemeinden'],
+      team: ['wer ist serge', 'wer ist vincent', 'wer ist miriam', 'wer sind serge', 'wer ist der inhaber', 'der inhaber', 'inhaber', 'wer leitet', 'wer fuhrt', 'mit wem rede', 'wer steckt dahinter', 'geschaftsfuhrer'],
+      'wat-doen-wij': ['was machen sie', 'was bieten sie an', 'was bieten sie', 'was ist uiterst groen', 'was fur ein unternehmen', 'was fur eine firma', 'welche leistungen', 'welche dienstleistungen', 'womit beschaftigen sie sich', 'was machen sie genau', 'was ist solar specialist', 'was macht solar specialist'],
+      klantportaal: ['kundenportal', 'kundenkonto', 'kunden portal', 'login', 'log in', 'einloggen', 'mein konto', 'mein account', 'mein kundenkonto', 'meine akte', 'mein vorgang', 'portal', 'angebot online unterschreiben', 'online unterschreiben', 'online unterzeichnen'],
+      keurmerken: ['gutesiegel', 'zertifiziert', 'zertifikat', 'zertifikate', 'zertifizierung', 'zugelassen', 'zulassung', 'qualitatssiegel', 'anerkannt', 'anerkennung', 'autorisierter installateur', 'autorisiert', 'akkreditiert', 'akkreditierung', 'installq'],
+      reviews: ['bewertung', 'bewertungen', 'rezension', 'rezensionen', 'erfahrungen', 'erfahrungsberichte', 'referenzen', 'kundenstimmen', 'testimonial', 'zufriedene kunden', 'meinungen'],
+      spanje: ['spanien', 'spanisch', 'spanische', 'im ausland', 'ausland'],
+      nazorg: ['nachbetreuung', 'nach der installation', 'nach der montage', 'nach der ubergabe', 'kundendienst', 'aftersales', 'after sales', 'nach dem einbau', 'nach dem kauf', 'nachsorge'],
+      'hulp-bij-aanvragen': ['forderung', 'forderungen', 'zuschuss', 'zuschusse', 'subvention', 'subventionen', 'forderprogramm', 'anreiz', 'anreize', 'steuerabzug', 'steuervorteil', 'gefordert', 'forderfahig', 'beihilfe', 'next generation'],
+      toestemming: ['genehmigung', 'genehmigungen', 'baugenehmigung', 'erlaubnis', 'erlaubt', 'zustimmung', 'eigentumergemeinschaft', 'eigentumerversammlung', 'hausverwaltung', 'vermieter', 'miete', 'mieter', 'mieten', 'mietwohnung', 'gemeinschaftseigentum', 'wohnungseigentum'],
+      vacatures: ['stellenangebot', 'stellenangebote', 'stellenanzeige', 'offene stelle', 'offene stellen', 'bewerbung', 'bewerben', 'jobs', 'job$', 'arbeiten bei ihnen', 'bei ihnen arbeiten', 'bei euch arbeiten', 'arbeit bei', 'einstellen', 'stellen sie ein', 'suchen sie mitarbeiter', 'suchen sie personal', 'personal gesucht', 'monteur gesucht', 'monteure gesucht', 'karriere', 'ausbildung', 'praktikum', 'lebenslauf', 'arbeitsplatz', 'arbeitsplatze', 'ich suche arbeit', 'ich suche eine stelle', 'ich suche einen job', 'mitarbeiter gesucht', 'team verstarken', 'verstarkung'],
+      talen: ['sprechen sie deutsch', 'sprechen sie englisch', 'sprechen sie spanisch', 'sprechen sie niederlandisch', 'sprechen sie hollandisch', 'sprecht ihr deutsch', 'sprechen sie auch deutsch', 'spricht jemand deutsch', 'spricht man deutsch', 'kann ich deutsch sprechen', 'auf deutsch', 'auf englisch', 'auf spanisch', 'in deutsch', 'in englisch', 'in spanisch', 'deutsch sprechen', 'englisch sprechen', 'spanisch sprechen', 'deutschsprachig', 'englischsprachig', 'spanischsprachig', 'welche sprachen'],
+      werkwijze: ['arbeitsweise', 'wie arbeiten sie', 'wie lauft der ablauf', 'wie lauft das ab', 'ablauf', 'welche schritte', 'was sind die schritte', 'schritt fur schritt', 'vorgehensweise', 'wie gehen sie vor', 'wie funktioniert die zusammenarbeit', 'prozess', 'das verfahren', 'vorgehen', 'wie verlauft', 'projektablauf']
+    },
+    past: ['geeignet', 'eignet sich', 'eignen sich', 'passt das', 'passt es', 'passt eine', 'passt ein', 'passen zu', 'passt zu', 'kann das bei mir', 'kann es bei mir', 'ist das bei mir moglich', 'ist es bei mir moglich', 'moglich bei mir', 'moglich in meinem', 'machbar', 'realisierbar', 'fur mein haus', 'fur meine wohnung', 'fur meine situation', 'bei meinem haus', 'bei meiner wohnung', 'bei meiner situation', 'fur mich geeignet', 'funktioniert das bei mir', 'funktioniert es bei mir', 'klappt das bei mir', 'geht das bei mir'],
+    aantalNodig: ['brauche', 'benotige', 'brauchen', 'benotigen', 'notig', 'passen', 'platz', 'grosse', 'leistung', 'kwp', 'kapazitat', 'muss ich', 'sollte ich', 'soll ich', 'installieren', 'installiert werden'],
+    wanneer: [
+      /\bwann (konnen|kann|konnten|wurden|werden|kommen|kommt|haben|hat|ist|sind|waren) (sie|ihr|jemand|man|ein|eine|noch|es|bei ihnen)\b.*\b(kommen|vorbeikommen|vorbei|besuchen|besichtigen|termin|frei|verfugbar|zeit|platz|luft|hausbesuch)\b/,
+      /\bwie schnell (konnen|kann|konnten|kommen|kommt|sind|haben) (sie|ihr|jemand|man)\b(?!.*\b(installieren|montieren|einbauen|liefern|fertig|aufbauen|anschliessen|beginnen|anfangen|starten|installation)\b)/,
+      /\b(konnen|konnten|wurden|kommen) (sie|ihr|jemand) (bei mir |bei uns )?(vorbeikommen|vorbei kommen|kommen|besuchen|vorbeischauen|vorbei schauen|vorbei)\b/,
+      /\b(konnen|konnten) (sie|ihr) .*\b(nachste woche|diese woche|morgen|ubermorgen|heute|dieses wochenende|am wochenende|montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|bald|nachsten monat|kommende woche)\b/,
+      /\b(fruhester|erster|nachster|nachstmoglicher) (freier |verfugbarer |moglicher )?(termin|zeitpunkt|platz|moment)/, /\bgibt es (noch )?(freie |verfugbare )?(termine|termin|platz|platze|luft|zeit)\b/, /\b(freie|verfugbare|offene) (termine|termin|zeiten|platze|zeitfenster)\b/,
+      /\bwann kann ich (einen termin|vorbeikommen|jemanden|sie)\b/, /\bwann konnen wir (uns treffen|einen termin)/
+    ],
+    besparing: ['sparen', 'spare', 'spart', 'ersparnis', 'einsparung', 'amortisation', 'amortisiert', 'amortisieren', 'rentiert', 'rentabel', 'rentabilitat', 'lohnt sich', 'lohnt es sich', 'lohnen sich', 'lohnt', 'rechnet sich', 'rechnet es sich', 'rechnen sich', 'wie viel bringt', 'was bringt', 'bringt es', 'wie viel spare', 'wie viel kann ich sparen', 'wie viel gewinn', 'verdienen', 'verdiene', 'gewinn', 'rendite', 'zahlt sich aus', 'es wert', 'lohnenswert', 'geld sparen'],
+    subsidie: ['forderung', 'forderungen', 'zuschuss', 'zuschusse', 'subvention', 'subventionen', 'forderprogramm', 'anreiz', 'steuerabzug', 'bezuschusst', 'gefordert', 'forderfahig'],
+    klacht: ['beschwerde', 'beschweren', 'reklamation', 'reklamieren', 'unzufrieden', 'nicht zufrieden', 'enttauscht', 'schlechter service', 'schlechte erfahrung', 'schlechter kundenservice', 'inakzeptabel', 'arger', 'frechheit', 'unverschamt', 'sauer', 'wutend', 'emport', 'nicht einverstanden', 'mangelhaft', 'schlechte arbeit'],
+    levens: /\b(lebensdauer|nutzungsdauer|lebenserwartung|haltbarkeit|langlebigkeit|wie lange (?:halt|halten|funktioniert|funktionieren|lebt|leben)\b|wie viele jahre (?:halt|halten|funktioniert|funktionieren|lebt|leben)\b|wie alt wird|wie alt werden|alle wie viele jahre)/,
+    levensTxt: /lebensdauer|nutzungsdauer|lebenserwartung|haltbarkeit|\bhalt(?:en)?\b.{0,40}\d|\d.{0,20}\bjahre?\b.{0,20}\bhalt(?:en)?\b/,
+    ook: [
+      /\b(kann|darf|mochte|will|wurde) (ich|wir) (das|es|so eins|so einen|so eine|dasselbe|dies)? ?auch (haben|bekommen)?\s*$/, /\b(ich|wir) (mochte|mochten|will|wollen|hatte|hatten) (das|es|dasselbe|so eins|so ein|so eine|dies)( gern| gerne)? auch\b/,
+      /\b(nachbar|nachbarin|freund|freundin|bekannter|bekannte|verwandte|verwandter|familie|bruder|schwester|schwager|kollege|kollegin|onkel|tante)\b.*\b(hat|haben|bekam|bekamen|hatte|hatten|liess|liessen)\b.*\b(von ihnen|bei ihnen|durch sie|von euch|bei euch|mit ihnen|installiert)\b/
+    ],
+    vergelijk: ['oder$', 'unterschied', 'unterschiede', 'versus', 'vs$', 'besser', 'gunstiger', 'billiger', 'teurer', 'effizienter', 'sparsamer', 'vergleich', 'vergleichen', 'anstatt', 'lieber', 'welche von', 'welches von', 'im vergleich'],
+    kan: ['konnen sie', 'konnten sie', 'konnt ihr', 'kannst du', 'wurden sie', 'sind sie in der lage', 'machen sie', 'bieten sie', 'installieren sie'],
+    aantal: [['wie viele', 'wieviele', 'welche leistung', 'welche grosse', 'welche kapazitat', 'wie gross', 'wie viel leistung', 'wie viel kapazitat', 'anzahl'], ['modul', 'solarmodul', 'solarpanel', 'panel', 'kwp', 'leistung', 'kapazitat', 'grosse', 'watt', 'wp$', 'anlage', 'photovoltaikanlage']],
+    werk: ['arbeit', 'tatig', 'aktiv', 'installier', 'montier', 'region', 'gebiet', 'umgebung', 'nahe', 'liefer', 'bedien', 'besuch', 'komm', 'anfahrt', 'einsatz', 'fahr', 'abdeck', 'gemeinde', 'gegend'],
+    plaatsen: ['heerlen', 'brunssum', 'landgraaf', 'sittard', 'maastricht', 'kerkrade', 'geleen', 'roermond', 'venlo', 'weert', 'limburg', 'brabant', 'belgien', 'deutschland', 'niederlande', 'holland', 'eindhoven', 'amsterdam', 'rotterdam', 'utrecht', 'aachen', 'koln', 'berlin', 'munchen', 'hamburg', 'frankfurt', 'wien', 'zurich', 'osterreich', 'schweiz', 'frankreich', 'portugal', 'italien', 'england', 'london', 'paris', 'usa'],
+    offtopic: ['pizza', 'hauptstadt', 'wetter', 'wettervorhersage', 'wetterbericht', 'fussball', 'rezept', 'bitcoin', 'aktien', 'witz', 'film', 'restaurant', 'politik', 'prasident', 'lied', 'horoskop', 'frankreich', 'lotto', 'netflix', 'hausaufgaben', 'mathe', 'mathematik', 'friseur', 'hund', 'katze', 'wie spat ist es', 'uhrzeit', 'hotel', 'urlaub', 'kino', 'musik']
   }
 };
 /* plaatsen waar wij (volgens de bedrijfskennis) naartoe gaan, naast de lijst uit het bestand: Spanje wordt apart behandeld */
-const SPAANS = ['madrid', 'barcelona', 'valencia', 'sevilla', 'malaga', 'alicante', 'murcia', 'marbella', 'benidorm', 'torrevieja', 'mallorca', 'palma', 'ibiza', 'canarias', 'tenerife', 'zaragoza', 'bilbao', 'granada', 'cadiz', 'girona', 'tarragona', 'almeria', 'costa del sol', 'costa blanca', 'costa brava', 'andalucia', 'cataluna', 'galicia', 'valladolid', 'cordoba', 'vigo', 'gran canaria', 'menorca', 'elche', 'estepona', 'fuengirola', 'javea', 'denia', 'calpe', 'spanje', 'spain', 'espana'];
+const SPAANS = ['madrid', 'barcelona', 'valencia', 'sevilla', 'malaga', 'alicante', 'murcia', 'marbella', 'benidorm', 'torrevieja', 'mallorca', 'palma', 'ibiza', 'canarias', 'tenerife', 'zaragoza', 'bilbao', 'granada', 'cadiz', 'girona', 'tarragona', 'almeria', 'costa del sol', 'costa blanca', 'costa brava', 'andalucia', 'cataluna', 'galicia', 'valladolid', 'cordoba', 'vigo', 'gran canaria', 'menorca', 'elche', 'estepona', 'fuengirola', 'javea', 'denia', 'calpe', 'spanje', 'spain', 'espana', 'spanien', 'teneriffa', 'kanarische inseln', 'kanarischen inseln', 'kanaren', 'andalusien', 'katalonien', 'balearen', 'balearische inseln', 'kastilien', 'galicien', 'galizien', 'baskenland', 'aragonien', 'asturien', 'kantabrien', 'kordoba', 'saragossa'];
+/* Spaanse plaatsnamen die alleen de Duitse tak erbij telt (de Spaanse tak laat zijn gedrag zoals het was) */
+const SPAANS_DE = ['lanzarote', 'fuerteventura', 'la gomera', 'formentera', 'costa de la luz', 'costa calida', 'costa dorada', 'costa del azahar', 'costa tropical', 'san sebastian', 'pamplona', 'cartagena', 'santander', 'oviedo', 'toledo', 'salamanca'];
 
 Object.assign(T.nl, {
   offtopic: 'Daar kan ik u in deze chat niet bij helpen. Ik beantwoord vragen over zonnepanelen, een thuisbatterij, een warmtepomp, airco en laadpalen. Voor iets anders belt of mailt u ons gerust: {tel} of {mail}. Of zal ik vragen of Vincent of Miriam u terugbelt?',
@@ -882,6 +1083,57 @@ Object.assign(T.es, {
   prijsBedrag: 'Aquí no doy ni confirmo ninguna cantidad, porque el precio varía de una vivienda a otra. El asesor hablará con usted de lo que sería en su caso, en una conversación sin compromiso.'
 });
 
+Object.assign(T.de, {
+  offtopic: 'Dabei kann ich Ihnen in diesem Chat nicht helfen. Ich beantworte Fragen zu Solarmodulen, Batteriespeichern, Wärmepumpen, Klimaanlagen und Ladestationen. Bei allem anderen rufen Sie uns gern an oder schreiben Sie uns: {tel} oder {mail}. Oder soll ich fragen, ob Vincent oder Miriam Sie zurückrufen kann?',
+  paginasIntro: 'Darauf habe ich keine kurze Antwort. Diese Seiten kommen der Frage am nächsten:',
+  paginasKan: 'Ob wir das machen, hängt von Ihrer Situation ab, und der Berater sagt es Ihnen gern. Diese Seiten kommen der Frage am nächsten:',
+  paginaRegel: '„{t}“: {k}',
+  belAanbod: 'Soll ich fragen, ob Vincent oder Miriam Sie zurückrufen kann?',
+  vraagProductSubsidie: 'Zu welchem Produkt möchten Sie das wissen?',
+  vraagProduct: 'Gern. Zu welchem Produkt möchten Sie das wissen?',
+  productChips: { zonnepanelen: 'Solarmodule', thuisbatterij: 'Batteriespeicher', warmtepomp: 'Wärmepumpe', airco: 'Klimaanlage', laadpaal: 'Ladestation' },
+  pastVan: {
+    zonnepanelen: 'Bei Solarmodulen hängt es von Ihrem Dach ab: der Ausrichtung und der Neigung, dem Schatten, dem Platz und dem Zustand des Dachs. Sicher wissen wir es erst nach dem Vor-Ort-Termin bei Ihnen zu Hause.',
+    thuisbatterij: 'Bei einem Batteriespeicher hängt es davon ab, wie viel Strom Ihnen übrig bleibt, was Sie abends verbrauchen und ob es einen geeigneten Platz gibt. Sicher wissen wir es erst nach dem Vor-Ort-Termin bei Ihnen zu Hause.',
+    warmtepomp: 'Bei einer Wärmepumpe hängt es von der Dämmung ab, davon, ob Ihr Haus mit Wasser von 50 Grad warm wird, vom Platz drinnen und draußen und von Ihrem Stromanschluss. Sicher wissen wir es erst nach dem Vor-Ort-Termin bei Ihnen zu Hause.',
+    airco: 'Bei einer Klimaanlage hängt es von den Räumen und von einem guten Platz für das Außengerät ab. Sicher wissen wir es erst nach dem Vor-Ort-Termin bei Ihnen zu Hause.',
+    laadpaal: 'Bei einer Ladestation hängt es davon ab, wo Ihr Auto parkt und was Ihr Anschluss verträgt. Sicher wissen wir es erst nach dem Vor-Ort-Termin bei Ihnen zu Hause.'
+  },
+  past: 'Bei {p} hängt es von Ihrem Zuhause ab, etwa vom Dach, vom Sicherungskasten und vom Platz. Sicher wissen wir es erst nach dem Vor-Ort-Termin bei Ihnen zu Hause.',
+  pastZelf: 'Sie können zuerst nachlesen, wie es funktioniert, und der Berater geht es unverbindlich mit Ihnen durch.',
+  pastPagina: 'Nachlesen, wie es funktioniert', adrescheck: '', keuzehulp: '', productPagina: 'Über dieses Produkt lesen', installLees: 'Über die Installation',
+  aantal: 'Wie viele Solarmodule Sie brauchen, hängt davon ab, wie viel Strom Sie verbrauchen, vom Platz auf Ihrem Dach und von seiner Ausrichtung. Der Berater berechnet es mit Ihnen beim Vor-Ort-Termin.',
+  rekenhulp: '', hoeWerkt: 'So funktioniert es',
+  plaatsJa: 'Ja, wir arbeiten unter anderem in {p}. Wir arbeiten von Kerkrade aus, im Süden der Niederlande.',
+  leesDeel: 'Diesen Abschnitt lesen', gesprekKnop: 'Gespräch vereinbaren',
+  klacht: 'Das tut uns leid. Erzählen Sie es uns, damit wir es gemeinsam lösen können.',
+  klachtBel: 'Sie können uns auch selbst anrufen oder schreiben.',
+  klachtStoring: 'Handelt es sich um eine Störung, melden Sie diese am schnellsten auf der Störungsseite.',
+  mailKnop: 'Schreiben Sie uns', contactKnop: 'Kontakt',
+  levensduurGeen: 'Die Lebensdauer ist je nach Gerät unterschiedlich und hängt von der Nutzung ab. Wie viele Jahre Sie erwarten können, sagt Ihnen der Berater für jedes Gerät; gute Wartung trägt dazu bei, dass es länger hält.',
+  onderhoudPagina: 'Wartung und Störungen', toestemmingPagina: 'Genehmigung',
+  wanneer: 'Sie wählen selbst einen freien Zeitpunkt. Das kann für einen Vor-Ort-Termin bei Ihnen zu Hause mit Serge sein oder für ein Gespräch mit Vincent, ebenfalls bei Ihnen zu Hause.',
+  wanneerSchouw: 'Vor-Ort-Termin bei mir zu Hause',
+  besparingZon: 'Was Solarmodule Ihnen sparen, hängt von Ihrem Verbrauch, von Ihrem Dach und davon ab, wie viel Strom Sie selbst nutzen. Einen Betrag nenne ich hier nicht. Die Seite „So funktioniert es“ nennt PVGIS, ein Werkzeug zur Schätzung der Erzeugung in Ihrer Gegend; danach berechnet der Berater es für Ihren Fall.',
+  besparingAlg: 'Was Sie sparen, hängt von Ihrem Zuhause, von Ihrem Verbrauch und davon ab, wie viel Strom Sie selbst nutzen. Einen Betrag nenne ich hier nicht; der Berater berechnet es mit Ihnen für Ihren Fall.',
+  opbrengstMaand: 'Erzeugung pro Monat', kostenPagina: 'Was die Kosten bestimmt',
+  vergelijkSlot: 'Welche der beiden besser zu Ihnen passt und was sie kostet, hängt von Ihrem Zuhause ab. Einen Preisvergleich mache ich hier nicht; der Berater legt sie Ihnen gern nebeneinander.',
+  vergelijkPagina: 'Zum Thema {d} lesen',
+  woning: {
+    tussenwoning: 'Ein Reihenhaus hat auf beiden Seiten Nachbarn und verliert deshalb weniger Wärme als ein Haus mit mehr Außenwänden. Der Platz im Garten, auf dem Dach und vor der Tür ist oft begrenzt.',
+    hoekwoning: 'Ein Eckhaus hat eine Außenwand mehr als die Häuser in der Mitte der Reihe. Diese Seitenwand verliert Wärme, aber die freie Seite kann auch zusätzliche Möglichkeiten bieten, etwas aufzustellen.',
+    'twee-onder-een-kap': 'Ein Doppelhaus hat drei freie Seiten und eine gemeinsame Wand mit den Nachbarn. Der Verbrauch ist im Durchschnitt höher als bei einem Reihenhaus.',
+    vrijstaand: 'Ein freistehendes Haus hat auf allen Seiten Außenwände und im Durchschnitt den höchsten Verbrauch aller Wohnungstypen. Oft haben Sie den meisten Platz, aber es gibt auch mehr zu bedenken.',
+    appartement: 'In einer Wohnung entscheiden Sie selten allein, denn unter anderem die Fassade gehört allen Eigentümern gemeinsam. Der Verbrauch ist im Durchschnitt der niedrigste aller Wohnungstypen, und das ändert, welche Schritte sinnvoll sind.'
+  },
+  woningSlot: 'Der Berater bespricht in einem unverbindlichen Gespräch mit Ihnen, was zu Ihrem Zuhause passt; sicher wissen wir es erst nach dem Vor-Ort-Termin bei Ihnen zu Hause.',
+  woningPagina: {},
+  merkAnder: 'Der Berater sagt Ihnen im Gespräch, ob in Ihrem Fall eine andere Marke möglich ist und welche Marken wir für Wärmepumpen, Klimaanlagen und Ladestationen verwenden.',
+  prijsIndicatieGeen: 'Auch eine Richtangabe oder einen „ab“-Preis nenne ich nicht, denn es ist von Haus zu Haus sehr unterschiedlich. Nach einem Beratungsgespräch erhalten Sie einen schriftlichen Vorschlag für Ihren Fall.',
+  prijsIndicatie: 'Auch eine Richtangabe oder einen „ab“-Preis nenne ich nicht, denn es ist von Haus zu Haus sehr unterschiedlich. Auf der Seite unten lesen Sie, was die Kosten bestimmt; nach einem Beratungsgespräch erhalten Sie einen schriftlichen Vorschlag für Ihren Fall.',
+  prijsBedrag: 'Einen Betrag nenne oder bestätige ich hier nicht, denn der Preis ist von Haus zu Haus unterschiedlich. Der Berater bespricht in einem unverbindlichen Gespräch, was es in Ihrem Fall wäre.'
+});
+
 /* ---------- woningtype, merk, indicatie, bedrag en terugbellen (20-12) ---------- */
 /* Alles op de genormaliseerde tekst (kleine letters, zonder accenten, leestekens als spatie). */
 const EXTRA = {
@@ -935,10 +1187,27 @@ const EXTRA = {
     indicatie: ['idea aproximada', 'aproximad', 'aproximadamente', 'mas o menos', 'orientativ', 'desde', 'estimacion', 'estimar', 'rango', 'promedio', 'media', 'indicacion', 'cifra aproximada', 'a ojo', 'grosso modo', 'una idea'],
     vul: ['dame', 'dime', 'deme', 'digame', 'dar', 'daria', 'puede', 'pueden', 'podria', 'podrian', 'una', 'un', 'idea', 'cifra', 'solo', 'simplemente', 'por', 'favor', 'al', 'menos', 'algo', 'aunque', 'sea', 'me', 'dices', 'decir', 'di', 'precio', 'precios', 'coste', 'costes', 'entonces', 'pues'],
     terugbel: ['llamenme', 'llamame', 'llamarme', 'me llamen', 'que me llamen', 'me llamas', 'me pueden llamar', 'me puede llamar', 'pueden llamarme', 'puede llamarme', 'me llaman', 'devolver la llamada', 'devuelvan la llamada', 'devuelvanme la llamada', 'quiero una llamada', 'contacten conmigo', 'contactenme', 'me contacten', 'pongase en contacto conmigo', 'pongan se en contacto conmigo', 'pónganse en contacto conmigo', 'ponganse en contacto conmigo']
+  },
+  de: {
+    woning: [
+      ['hoekwoning', /\beckhaus|\beckhauser|\becke haus|\bendhaus|\bendreihenhaus|\breiheneckhaus|\beckreihenhaus|\becke reihenhaus/],
+      ['twee-onder-een-kap', /\bdoppelhaus|\bdoppelhaushalfte|\bdoppel haus|\bdoppelhauser/],
+      ['vrijstaand', /\beinfamilienhaus|\bfreistehend|\bvilla\b|\bvillen\b|\bchalet\b|\bfinca\b|\beinzelhaus|\bfreistehendes/],
+      ['tussenwoning', /\breihenhaus|\breihenhauser|\breihenmittelhaus|\bmittelhaus|\breihenmittel/],
+      ['appartement', /\bwohnung|\bapartment|\bpiso\b|\bpisos\b|\beigentumswohnung|\bmehrfamilienhaus|\bdachgeschoss|\bpenthouse|\bmaisonette|\bwohnblock/]
+    ],
+    vraagwoord: ['wann', 'wo', 'warum', 'wieso', 'weshalb', 'welche', 'welcher', 'welches', 'welchen', 'wer', 'wie', 'was'],
+    jn: /^(?:funktioniert|funktionieren|kann|konnen|konnte|darf|durfen|passt|passen|ist|sind|haben|hat|gibt|geht|gehen|machen|macht|lohnt|wird|werden|wurde|wurden|soll|sollte|sollen|bieten|installieren)\b/,
+    advies: ['empfehlen', 'empfehlung', 'empfiehlt', 'empfohlen', 'raten', 'rat$', 'beraten', 'tipps', 'tipp', 'vorschlag', 'vorschlagen', 'was passt', 'was eignet', 'was wurden sie', 'was soll ich', 'was sollten wir', 'was konnen wir', 'was kann ich', 'moglichkeiten', 'optionen', 'was ist am besten', 'was ist sinnvoll', 'was ist klug', 'was bietet sich an', 'was bietet sich'],
+    merk: /\b(?:tesla|powerwall|huawei|sma|growatt|enphase|victron|sonnen|byd|lg|daikin|mitsubishi|panasonic|fronius|solax|sungrow|samsung|vaillant|nibe|toshiba|bosch|viessmann|kostal|hoymiles|jinko|trina|longi|qcells|alpha ?ess|fox ?ess|sigenergy|easee|zaptec)\b/g,
+    merkVraag: n => /\b(?:sie|ihr)\b/.test(n) && /\b(?:arbeiten|arbeitet|verwenden|verwendet|nutzen|nutzt|installieren|installiert|verkaufen|verkauft|liefern|liefert|bieten|bietet|haben|hat|fuhren|fuhrt|montieren|montiert|unterstutzen|konnen|kann|machen|macht|setzen)\w*/.test(n) && !/\b(?:reparier|repar|wart|service|ersetz|austausch|storung|defekt|kaputt|fehler)\w*/.test(n),
+    indicatie: ['grobe idee', 'grobe richtung', 'richtung', 'ungefahr', 'circa', 'ca$', 'etwa$', 'richtwert', 'richtpreis', 'schatzung', 'geschatzt', 'grob', 'durchschnitt', 'durchschnittlich', 'ab wie viel', 'ab welchem preis', 'ab preis', 'startpreis', 'ab$', 'spanne', 'preisspanne', 'bandbreite', 'grossenordnung', 'anhaltspunkt', 'orientierung', 'pi mal daumen', 'pauschal', 'ballpark', 'eine vorstellung', 'eine ahnung', 'irgendeine idee'],
+    vul: ['geben', 'gib', 'nennen', 'nenn', 'nennt', 'sagen', 'sag', 'mal', 'doch', 'bitte', 'einfach', 'wenigstens', 'zumindest', 'irgendeine', 'irgendwas', 'idee', 'zahl', 'betrag', 'preis', 'preise', 'kosten', 'chat', 'bot', 'trotzdem', 'dann', 'also', 'nun', 'jetzt'],
+    terugbel: ['ruckruf', 'rueckruf', 'ruckrufen', 'zuruckrufen', 'zuruck rufen', 'rufen sie mich an', 'rufen sie mich zuruck', 'rufen sie uns an', 'rufen sie uns zuruck', 'ruf mich an', 'ruf mich zuruck', 'ruft mich an', 'ruft mich zuruck', 'rufen sie an', 'ruft an', 'mich anrufen', 'uns anrufen', 'mich bitte anrufen', 'konnen sie mich anrufen', 'konnten sie mich anrufen', 'konnen sie mich zuruckrufen', 'rufen sie mich bitte', 'rufen sie mich doch', 'melden sie sich bei mir', 'melden sie sich telefonisch', 'kontaktieren sie mich', 'nehmen sie kontakt mit mir auf', 'nehmen sie kontakt auf', 'kontakt mit mir auf', 'ich mochte einen anruf', 'ich hatte gern einen anruf', 'ich hatte gerne einen anruf', 'angerufen werden', 'zuruckgerufen werden', 'lassen sie mich anrufen', 'lassen sie mich zuruckrufen', 'bitte um ruckruf', 'bitte um rueckruf']
   }
 };
 /* een bedrag in de vraag: cijfers of een getalwoord met euro, dollar of een valutateken */
-const BEDRAG_VRAAG = /€\s?\d|\$\s?\d|£\s?\d|\d[\d.,]*\s?(?:k\s?)?(?:[€$£]|(?:euro|euros|eur|dollars?|usd|dolares)\b)|\b(?:euro|euros|eur|usd)\s?\d|\b(?:honderd|duizend|tweeduizend|drieduizend|vierduizend|vijfduizend|zesduizend|zevenduizend|achtduizend|negenduizend|tienduizend|hundred|thousand|mil|cien|cientos|dos mil|tres mil|cinco mil|diez mil|cinco|vijf|tien|twintig|dertig|veertig|vijftig|five|ten|twenty|thirty|forty|fifty)\s+(?:euro|euros|eur|dollars?|dolares)\b/i;
+const BEDRAG_VRAAG = /€\s?\d|\$\s?\d|£\s?\d|\d[\d.,]*\s?(?:k\s?)?(?:[€$£]|(?:euro|euros|eur|dollars?|usd|dolares)\b)|\b(?:euro|euros|eur|usd)\s?\d|\b(?:honderd|duizend|tweeduizend|drieduizend|vierduizend|vijfduizend|zesduizend|zevenduizend|achtduizend|negenduizend|tienduizend|hundred|thousand|mil|cien|cientos|dos mil|tres mil|cinco mil|diez mil|cinco|vijf|tien|twintig|dertig|veertig|vijftig|five|ten|twenty|thirty|forty|fifty|hundert|tausend|eintausend|zweihundert|dreihundert|vierhundert|funfhundert|fuenfhundert|sechshundert|siebenhundert|achthundert|neunhundert|zweitausend|dreitausend|viertausend|funftausend|fuenftausend|sechstausend|siebentausend|achttausend|neuntausend|zehntausend|funf|fuenf|zehn|zwanzig|drei(?:ss|ß)ig|vierzig|funfzig|fuenfzig)\s+(?:euro|euros|eur|dollars?|dolares)\b/i;
 
 const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
   const X = T[taal], D = DATA[taal];
@@ -1161,7 +1430,8 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
   /* een antwoord uit de kennis: de eerste zinnen (tot ~320 tekens, hooguit 3) en zo nodig "Lees meer" */
   /* een zin die met "dit/dat/ze" begint, of een los "ja/nee", staat zonder zijn vraag of kop nergens: dan komt de vraag of kop erboven */
   const AANLOOP = /^(dit|dat|deze|die|het|ze|zij|hij|ook|maar|en|dan|zo|daarom|daardoor|daarmee|hierdoor|hiermee|they|it|this|these|that|those|also|but|and|then|so|thus|therefore|bovendien|verder|daarnaast|alleen|wel|toch|moreover|furthermore|in addition|only|however|ademas|solo|sin embargo|asimismo|esto|esta|este|estos|estas|ello|ellos|ellas|eso|pero|y|tambien|entonces|asi|por eso|por tanto)\b/;
-  const aanloopZin = x => AANLOOP.test(uniform(x));
+  const AANLOOP_DE = /^(dies|diese|dieser|dieses|diesem|diesen|dadurch|daher|deshalb|darum|damit|dafur|dabei|dazu|ausserdem|zudem|ebenfalls|auch|aber|jedoch|trotzdem|dann|und|so|nur|sonst|ebenso)\b/;
+  const aanloopZin = x => (taal === 'de' ? AANLOOP_DE : AANLOOP).test(uniform(x));
   const kennisPlan = (e, soort) => {
     const k = korter(e.a, 320, e.w ? 2 : 3);
     const metVraag = !e.w && e.v && aanloopZin(String([].concat(k.tekst)[0]));
@@ -1567,7 +1837,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
       if (gezien.has(sleutel)) continue;
       gezien.add(sleutel);
       const k = kop && kop !== titel ? kop : '';
-      regels.push(k ? X.paginaRegel.replace('{t}', titel).replace('{k}', (/^[A-ZÀ-Ý][a-zà-ÿ]/.test(k) ? k.charAt(0).toLowerCase() + k.slice(1) : k)) : '‘' + titel + '’');
+      regels.push(k ? X.paginaRegel.replace('{t}', titel).replace('{k}', (taal !== 'de' && /^[A-ZÀ-Ý][a-zà-ÿ]/.test(k) ? k.charAt(0).toLowerCase() + k.slice(1) : k)) : '‘' + titel + '’');
       acties.push({ t: titel.length > 38 ? titel.slice(0, 36).replace(/\s+\S*$/, '') + '…' : titel, href: link(pad) });
       if (regels.length >= 3) break;
     }
@@ -1628,7 +1898,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     const eerste = o => { const x = E.find(e => e.e.w && e.o === o); return x ? (zinnen(x.e.a).map(t => t.trim()).filter(t => t && !BEDRAG.test(t))[0] || '') : ''; };
     const regels = prods.slice(0, 2).map(eerste).filter(Boolean);
     if (regels.length < 2) return null;
-    const acties = prods.slice(0, 2).map(d => ({ t: X.vergelijkPagina.replace('{d}', X.productChips[d].toLowerCase()), href: link('diensten/' + d + '.html') }));
+    const acties = prods.slice(0, 2).map(d => ({ t: X.vergelijkPagina.replace('{d}', taal === 'de' ? X.productChips[d] : X.productChips[d].toLowerCase()), href: link('diensten/' + d + '.html') }));
     acties.push({ t: X.gesprekKnop, href: link('afspraak.html#verkoop'), rand: true });
     st.onderwerp = prods[prods.length - 1];
     return metChips(plan('vergelijk', regels.concat(X.vergelijkSlot), { acties }), 'vergelijk');
@@ -1679,12 +1949,13 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
   };
   const plaatsPlan = (n, tk) => {
     /* "een showroom in Spanje?" is een vraag over langskomen: die beantwoordt de afspraak */
-    if (heeft(n, ['showroom', 'sala de exposicion', 'exposicion'])) return null;
-    const lijst = SL.plaatsen.concat(SPAANS).filter(w => (' ' + n + ' ').includes(' ' + w + ' '));
+    if (heeft(n, ['showroom', 'sala de exposicion', 'exposicion', 'ausstellungsraum', 'ausstellung', 'schauraum'])) return null;
+    const spaans = taal === 'de' ? SPAANS.concat(SPAANS_DE) : SPAANS;
+    const lijst = SL.plaatsen.concat(spaans).filter(w => (' ' + n + ' ').includes(' ' + w + ' '));
     if (!lijst.length) return null;
-    if (!SL.werk.some(w => tk.some(t => t.startsWith(w.trim()))) && !/\bin\b|\bnaar\b|\bbij\b|\ben\b|\ben\b|\bto\b|\ba\b/.test(' ' + n + ' ')) return null;
+    if (!SL.werk.some(w => tk.some(t => t.startsWith(w.trim()))) && !(taal === 'de' ? /\bin\b|\bim\b|\bnach\b|\bbei\b|\bauf\b|\bzu\b|\ban\b/ : /\bin\b|\bnaar\b|\bbij\b|\ben\b|\ben\b|\bto\b|\ba\b/).test(' ' + n + ' ')) return null;
     const plek = lijst[0];
-    if (SPAANS.includes(plek) || plek === 'canarias') return feitPlan(feitById('spanje') || feitById('werkgebied'), null);
+    if (spaans.includes(plek) || plek === 'canarias') return feitPlan(feitById('spanje') || feitById('werkgebied'), null);
     const bev = ((sec.pl || {}).bevestigd || []).find(b => uniform(b) === plek);
     if (bev) return metChips(plan('plaats', X.plaatsJa.replace('{p}', bev), { acties: [{ t: X.leesMeer, href: link(taal === 'nl' ? 'werkgebied.html' : 'contact.html') }] }), 'plaats');
     return feitPlan(feitById('werkgebied'), null);
@@ -1751,7 +2022,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     return metChips(p, 'prijs');
   };
   /* "bel me liever niet", "don't call me", "no me llamen" is geen vraag om terug te bellen */
-  const NIET_BELLEN = /\bbel (?:me|mij|ons)(?: liever| maar)? (?:niet|nooit)\b|\bniet (?:terug ?)?(?:bellen|gebeld)\b|\bgeen (?:telefoon|telefoontje|belletje)\b|\b(?:don t|dont|do not|never|please don t|please do not) (?:call|ring|phone)\b|\bno (?:calls?|phone calls?)\b|\bno me (?:llamen|llames|llame|llaméis)\b|\bsin llamadas?\b/;
+  const NIET_BELLEN = /\bbel (?:me|mij|ons)(?: liever| maar)? (?:niet|nooit)\b|\bniet (?:terug ?)?(?:bellen|gebeld)\b|\bgeen (?:telefoon|telefoontje|belletje)\b|\b(?:don t|dont|do not|never|please don t|please do not) (?:call|ring|phone)\b|\bno (?:calls?|phone calls?)\b|\bno me (?:llamen|llames|llame|llaméis)\b|\bsin llamadas?\b|\b(?:bitte )?nicht anrufen\b|\bkeine anrufe\b|\bkeinen anruf\b|\brufen sie mich nicht an\b|\bruf mich nicht an\b|\bnicht zuruckrufen\b|\bohne anruf\b|\bnur per (?:mail|e mail|email)\b/;
   const wilTerugbel = n => EX.terugbel.some(f => heeft(n, [zonderAccent(f)])) && !NIET_BELLEN.test(n);
 
   const vraag = async tekst => {
@@ -1772,7 +2043,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     markeerGebruikt(n);
 
     /* 1. veiligheid gaat voor alles */
-    if (heeft(taal === 'nl' ? n : n.replace(/\bbrands?\b/g, ' '), KW.gevaar)) {
+    if (heeft(taal === 'nl' || taal === 'de' ? n : n.replace(/\bbrands?\b/g, ' '), KW.gevaar)) {
       st.wacht = null;
       const ond = onderwerpen(n, tk);
       if (ond.lijst.length) st.onderwerp = ond.lijst[ond.lijst.length - 1];
@@ -1916,7 +2187,7 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
       const f = feitById(id);
       if (!f) continue;
       /* "een showroom in Spanje?" gaat over langskomen, niet over werken in Spanje: dat beantwoordt de afspraak (Spaans: geen showroom in Spanje) */
-      if (id === 'spanje' && heeft(n, ['showroom', 'sala de exposicion', 'exposicion'])) continue;
+      if (id === 'spanje' && heeft(n, ['showroom', 'sala de exposicion', 'exposicion', 'ausstellungsraum', 'ausstellung', 'schauraum'])) continue;
       if (k.punten === 9) break;
       if (!dienstVraag && FAQ_EERST.includes(id) && faqVraag && heeft(faqVraag, sleutelLijsten[id])) break;
       /* een algemeen antwoord over regels en hulp mag een specifiek onderdeel (VvE, comunidad, vergunning) niet opslokken */
@@ -1959,13 +2230,13 @@ const maakMotor = ({ taal, kennis, laadZoek, laadSecties, P, UG }) => {
     }
 
     /* 6a. na een prijsantwoord alleen een ander product noemen ("en een thuisbatterij?"): ook dat blijft bij de prijs (20-12) */
-    if (st.prijsLaatste && ond.sterk.size === 1 && tk.length <= 6 && (/^(en|ook|and|also|y|plus|dan|what about|hoe zit het met|y que)\b/.test(n) || /\b(erbij|ook|too|well|tambien|daarbij|ademas)$/.test(n)) && !maakWoorden(n, tk, ond, [...SL.stop, ...ond.specifiek]).length) {
+    if (st.prijsLaatste && ond.sterk.size === 1 && tk.length <= 6 && (/^(en|ook|and|also|y|plus|dan|what about|hoe zit het met|y que|und|auch|was ist mit|wie sieht es mit)\b/.test(n) || /\b(erbij|ook|too|well|tambien|daarbij|ademas|dazu|ebenfalls)$/.test(n)) && !maakWoorden(n, tk, ond, [...SL.stop, ...ond.specifiek]).length) {
       st.onderwerp = [...ond.sterk][0];
       return prijsPlan(st.onderwerp);
     }
 
     /* 6b. alleen een product, met een voegwoordje ("en zonnepanelen erbij?", "and a charger too?"): de uitleg van dat product */
-    if (ond.sterk.size === 1 && k.soort !== 'kennis' && k.soort !== 'intro' && tk.length <= 6 && (/^(en|ook|and|also|y|plus|dan|what about|hoe zit het met|y que)\b/.test(n) || /\b(erbij|ook|too|well|tambien|daarbij|ademas)$/.test(n)) && !maakWoorden(n, tk, ond, [...SL.stop, ...ond.specifiek]).length) {
+    if (ond.sterk.size === 1 && k.soort !== 'kennis' && k.soort !== 'intro' && tk.length <= 6 && (/^(en|ook|and|also|y|plus|dan|what about|hoe zit het met|y que|und|auch|was ist mit|wie sieht es mit)\b/.test(n) || /\b(erbij|ook|too|well|tambien|daarbij|ademas|dazu|ebenfalls)$/.test(n)) && !maakWoorden(n, tk, ond, [...SL.stop, ...ond.specifiek]).length) {
       const x = E.find(e => e.e.w && e.o === [...ond.sterk][0]);
       if (x) return kennisPlan(x.e, 'intro');
     }
